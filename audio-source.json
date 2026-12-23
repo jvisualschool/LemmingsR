@@ -1,5 +1,5 @@
 {
-  "archive": "audio-source.zip",
+  "archive": "https://github.com/jvisualschool/LemmingsR/releases/download/v0.9.1/audio-source.zip",
   "archive_bytes": 111136458,
   "archive_sha256": "948b951926f28866ec28f70aaa13c7ad20780539e4c53ae20c9bd379b9e7e279",
   "license": "LGPL-2.1-or-later",
