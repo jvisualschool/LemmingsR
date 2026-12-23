@@ -1,0 +1,48 @@
+Lemmings R {version}     /     English | 한국어
+
+The ZIP includes all 28 original DOS VGA files and 121 recordings.
+
+WINDOWS PC
+1. In File Explorer, right-click the ZIP and choose Extract All.
+   Keep Play.exe and the game folder together. Do not open index.html.
+2. Open Play.exe. Leave its console window open. If a browser does not open,
+   copy the address starting with http://127.0.0.1 into Chrome or Edge.
+3. Click 게임 시작 (Start). Try Fun 01, select Digger with [D], then click
+   a walker on the upper floor. [Space] pauses. [R] restarts the stage.
+4. Click the upper-right stage number for all four ranks. To hear the music,
+   open the gear menu and select 배경음악 듣기.
+5. Close the browser tab, then press [Ctrl + C] in the console to quit.
+
+The Apple silicon launcher is Play-Mac. Both launchers are unsigned.
+Use only a trusted copy. If your system blocks the launcher and you already
+have Python 3, open a terminal in the extracted LemmingsR folder and use
+one of the commands below. Open http://127.0.0.1:8081/ while it runs.
+On Windows     py -3 -m http.server 8081 --bind 127.0.0.1 --directory game
+On macOS/Linux python3 -m http.server 8081 --bind 127.0.0.1 --directory game
+
+한국어
+ZIP에 원본 DOS VGA 파일 28개와 음원 121곡이 포함돼 있습니다.
+
+1. ZIP 파일을 우클릭하고 [모두 압축 풀기]를 선택하세요.
+   Play.exe와 game 폴더는 함께 두세요. index.html은 직접 열지 마세요.
+2. Windows에서는 Play.exe, Apple Silicon Mac에서는 Play-Mac을 여세요.
+   인터넷 연결은 필요 없습니다. 실행 창은 게임을 하는 동안 열어 두세요.
+   브라우저가 열리지 않으면 창의 http://127.0.0.1로 시작하는 주소를 복사하세요.
+3. [게임 시작]을 누르세요. Fun 01에서 [D]를 누르고 위층을 걷는 레밍을 클릭하세요.
+   [Space]는 일시정지, [R]은 현재 스테이지 다시 시작입니다.
+4. 오른쪽 위 스테이지 번호를 누르면 난이도를 고를 수 있습니다.
+   음악을 따로 들으려면 톱니바퀴에서 [배경음악 듣기]를 여세요.
+5. 브라우저 탭을 닫은 다음 실행 창에서 [Ctrl + C]를 누르면 종료됩니다.
+
+두 실행기는 디지털 서명이 없습니다. 출처를 확인하고 사용하세요.
+실행이 차단되고 Python 3이 설치되어 있다면 압축을 푼 LemmingsR 폴더에서
+터미널을 열어 위의 운영체제별 명령을 실행한 뒤 http://127.0.0.1:8081/ 을 여세요.
+
+Stage guide / 스테이지 안내     guide/stages.md | guide/stages.ko.md
+Based on Edward Kim and contributors' Oh My Lemmings
+https://github.com/edwardkim/ohmylemmings
+See game/LICENSE, game/THIRD_PARTY_NOTICES.txt and game/audio-source.zip.
+Credits and rights / 제작 및 권리    CREDITS-AND-RIGHTS.md
+Original DOS data / 원본 DOS 데이터   DOS-DATA-RIGHTS.txt
+Original Lemmings by DMA Design, copyright credit © 1991 Psygnosis Ltd.
+원작 개발 DMA Design, 원본 설명서 저작권 표기 © 1991 Psygnosis Ltd.

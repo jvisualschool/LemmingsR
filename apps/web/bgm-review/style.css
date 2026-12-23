@@ -1,0 +1,19 @@
+:root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#0c1220;color:#edf3ff}*{box-sizing:border-box}body{margin:0}main{width:min(1100px,100%);padding:20px;margin:auto}header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}h1{font-size:25px;margin:0}a{color:#a8ceff;text-decoration:none}a:hover{text-decoration:underline}header a{border:1px solid #496285;border-radius:8px;padding:10px 14px;white-space:nowrap}.toolbar{display:flex;gap:18px;align-items:center;margin-bottom:18px;flex-wrap:wrap}.toolbar a{margin-left:auto;font-size:13px}button{border:1px solid #496285;border-radius:8px;background:#243a5b;color:#f1f6ff;padding:10px 14px;font:inherit;cursor:pointer}button:hover{background:#315176}button:focus-visible,a:focus-visible{outline:3px solid #a4ceff;outline-offset:3px}#play-all{background:#2a67c0;font-weight:650}output{font-variant-numeric:tabular-nums}.toolbar output{color:#a9bed8;font-size:14px}.tracks{display:grid;grid-template-columns:1fr 1fr;gap:10px}.track{display:grid;grid-template-columns:1fr auto;gap:8px;border:1px solid #30435e;border-radius:10px;padding:14px;background:#17253b}.track.active{border-color:#8bc2ff;background:#213855}.track button{text-align:left;border:0;background:none;padding:0;font-weight:650;font-size:16px}.track .meta{color:#abc1dc;font-size:13px}.track .downloads{display:flex;align-items:center;gap:12px;font-size:12px}.track .time{font-size:14px;color:#c5d9f2;align-self:center}.player{position:sticky;bottom:12px;background:#1b2e4af5;border:1px solid #526f95;border-radius:12px;margin-top:20px;padding:14px;box-shadow:0 8px 32px #0006}.now{display:flex;align-items:center;gap:14px;margin-bottom:8px}.now>div{flex:1}.now output{font-weight:650}.now p{font-size:12px;color:#aac2e1;margin:4px 0 0}audio{display:block;width:100%;height:42px}@media(max-width:600px){main{padding:12px}.tracks{grid-template-columns:1fr}h1{font-size:20px}header a{font-size:13px;padding:8px}.player{bottom:8px;padding:10px}.track button{font-size:15px}}
+
+.summary{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}.summary span{color:#bdd6f5;font-size:12px;background:#233a59;border-radius:5px;padding:4px 7px}.specs{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0}.specs dt{font-size:11px;color:#9db3cf}.specs dd{margin:4px 0 0;font-size:14px}.track details{grid-column:1/-1;font-size:13px;margin:5px 0}.track details summary{cursor:pointer;color:#c7dfff}.instruments{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:12px 0}.instruments>div{display:flex;gap:8px}.instruments dt{color:#9eb8d9;min-width:56px}.instruments dd{margin:0;font-size:12px}.quality{color:#a9bfdc;font-size:12px;line-height:1.7}.track .downloads{grid-column:1/-1;justify-content:flex-end;margin-top:4px}
+
+.track-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.track .track-play {
+    background: #264773;
+    border: 1px solid #698bbb;
+    border-radius: 7px;
+    min-width: 5em;
+    padding: 7px 9px;
+    font-size: 13px;
+    text-align: center;
+}
+.track .track-play:hover { background: #315b90; }

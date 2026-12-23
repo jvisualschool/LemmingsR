@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>효과음 확인 | Lemmings R</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../icon-controls.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>효과음 확인</h1>
+    <div class="workspace" id="workspace" aria-busy="true">
+      <section class="library" aria-label="효과음 목록">
+        <div id="rows" class="rows"></div>
+        <div class="toolbar library-toolbar">
+          <input id="search" type="search" autocomplete="off" placeholder="효과음 검색" aria-label="효과음 검색" disabled>
+        </div>
+      </section>
+      <section class="preview" aria-labelledby="effect-title">
+        <div class="effect-info"><h2 id="effect-title"></h2><p id="timing"></p></div>
+        <figure>
+          <canvas id="scene" width="900" height="510" role="img" aria-label="효과음 장면"></canvas>
+          <figcaption id="scene-name"></figcaption>
+        </figure>
+        <div class="toolbar preview-toolbar">
+          <button id="play" class="icon-control primary" type="button" aria-label="재생" data-tooltip="재생" disabled><svg aria-hidden="true"><use href="../lucide.svg#play"></use></svg></button>
+          <select id="variant" aria-label="효과음 버전" disabled></select>
+          <output id="duration"></output>
+          <a class="icon-control back" href="../settings.html" aria-label="설정으로 돌아가기" data-tooltip="설정으로 돌아가기"><svg aria-hidden="true"><use href="../lucide.svg#arrow-left"></use></svg></a>
+        </div>
+        <p id="error" class="error" role="status"></p>
+      </section>
+    </div>
+    <audio id="clip" preload="none"></audio>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

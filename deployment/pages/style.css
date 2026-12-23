@@ -1,0 +1,35 @@
+html { color-scheme: dark; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  background: #141414;
+  color: #ece8e3;
+  font: 0.9375rem/1.5 system-ui, sans-serif;
+}
+header, footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  padding: 0.65rem clamp(0.75rem, 2vw, 1.75rem);
+}
+header { border-bottom: 1px solid #4b3d32; }
+h1 { margin: 0; font: 800 clamp(1.25rem, 4vw, 1.9rem)/1.1 system-ui, sans-serif; }
+h1 span { color: #d9b99c; font-size: 0.55em; font-weight: 500; }
+a { color: #ffbd82; }
+.open-game {
+  padding: 0.35rem 0.7rem;
+  border: 1px solid #8d674c;
+  border-radius: 0.4rem;
+  text-decoration: none;
+}
+.open-game span { margin-inline-start: 0.35rem; }
+a:hover { color: #ffe6cb; }
+a:focus-visible { outline: 2px solid #ffbd82; outline-offset: 3px; }
+main { display: flex; background: #0b1119; }
+iframe { display: block; width: 100%; min-height: 60svh; border: 0; }
+footer { justify-content: flex-start; color: #dfd3c6; font-size: 0.8125rem; }

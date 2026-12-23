@@ -1,0 +1,71 @@
+{
+  "scope": "Original-free composed practice tones through owned output/continuations; fixed native PCM/state/map/RGB",
+  "cases": [
+    {
+      "name": "44100-0",
+      "frames": 41582,
+      "pcm_sha256": "87222651f4b6676153324a8669121a6b4375686cafd35ec52046a686b616d9c1",
+      "peak": 0,
+      "nonzero": 0,
+      "state_sha256": "57ecc60548d4e76ab782dc7fcbddb8f3581fc9c6fa6bd8bc674979c98780cb1e",
+      "rgb_sha256": "227dff6ca48be1775e00718a5e0a9909a003d74b6f7dbf9d221b856f13b36e1a",
+      "terrain_sha256": "daced2db27e22d0ce50a2be895f037d57e7d4b4d1369c50432bd253c14eaeaed",
+      "objects_sha256": "ca4f1529bc9e391d5352203381aaa10e3d7305c381b998ac6bcd590341adedcc"
+    },
+    {
+      "name": "44100-33",
+      "frames": 41582,
+      "pcm_sha256": "3120db20fb06f63101b76d0c271770bd4323c334a1a6082277794c7d37e7e735",
+      "peak": 2637,
+      "nonzero": 32624,
+      "state_sha256": "57ecc60548d4e76ab782dc7fcbddb8f3581fc9c6fa6bd8bc674979c98780cb1e",
+      "rgb_sha256": "227dff6ca48be1775e00718a5e0a9909a003d74b6f7dbf9d221b856f13b36e1a",
+      "terrain_sha256": "daced2db27e22d0ce50a2be895f037d57e7d4b4d1369c50432bd253c14eaeaed",
+      "objects_sha256": "ca4f1529bc9e391d5352203381aaa10e3d7305c381b998ac6bcd590341adedcc"
+    },
+    {
+      "name": "44100-100",
+      "frames": 41582,
+      "pcm_sha256": "3ee524b2dd932fa29c1ff9a891617610a452a82f1f63ac44e5d0e8e023dc6c51",
+      "peak": 7992,
+      "nonzero": 32661,
+      "state_sha256": "57ecc60548d4e76ab782dc7fcbddb8f3581fc9c6fa6bd8bc674979c98780cb1e",
+      "rgb_sha256": "227dff6ca48be1775e00718a5e0a9909a003d74b6f7dbf9d221b856f13b36e1a",
+      "terrain_sha256": "daced2db27e22d0ce50a2be895f037d57e7d4b4d1369c50432bd253c14eaeaed",
+      "objects_sha256": "ca4f1529bc9e391d5352203381aaa10e3d7305c381b998ac6bcd590341adedcc"
+    },
+    {
+      "name": "48000-0",
+      "frames": 41582,
+      "pcm_sha256": "87222651f4b6676153324a8669121a6b4375686cafd35ec52046a686b616d9c1",
+      "peak": 0,
+      "nonzero": 0,
+      "state_sha256": "57ecc60548d4e76ab782dc7fcbddb8f3581fc9c6fa6bd8bc674979c98780cb1e",
+      "rgb_sha256": "227dff6ca48be1775e00718a5e0a9909a003d74b6f7dbf9d221b856f13b36e1a",
+      "terrain_sha256": "daced2db27e22d0ce50a2be895f037d57e7d4b4d1369c50432bd253c14eaeaed",
+      "objects_sha256": "ca4f1529bc9e391d5352203381aaa10e3d7305c381b998ac6bcd590341adedcc"
+    },
+    {
+      "name": "48000-33",
+      "frames": 41582,
+      "pcm_sha256": "37d8f58ca03a5fb2168747dfbf102522121c0edf303ae14c0cfe11719d35db42",
+      "peak": 2582,
+      "nonzero": 32642,
+      "state_sha256": "57ecc60548d4e76ab782dc7fcbddb8f3581fc9c6fa6bd8bc674979c98780cb1e",
+      "rgb_sha256": "227dff6ca48be1775e00718a5e0a9909a003d74b6f7dbf9d221b856f13b36e1a",
+      "terrain_sha256": "daced2db27e22d0ce50a2be895f037d57e7d4b4d1369c50432bd253c14eaeaed",
+      "objects_sha256": "ca4f1529bc9e391d5352203381aaa10e3d7305c381b998ac6bcd590341adedcc"
+    },
+    {
+      "name": "48000-100",
+      "frames": 41582,
+      "pcm_sha256": "fa009da2dd4aa41b0dbb9805a53c28a40ac860a032117d926bf8308e11aeff12",
+      "peak": 7827,
+      "nonzero": 32673,
+      "state_sha256": "57ecc60548d4e76ab782dc7fcbddb8f3581fc9c6fa6bd8bc674979c98780cb1e",
+      "rgb_sha256": "227dff6ca48be1775e00718a5e0a9909a003d74b6f7dbf9d221b856f13b36e1a",
+      "terrain_sha256": "daced2db27e22d0ce50a2be895f037d57e7d4b4d1369c50432bd253c14eaeaed",
+      "objects_sha256": "ca4f1529bc9e391d5352203381aaa10e3d7305c381b998ac6bcd590341adedcc"
+    }
+  ]
+}

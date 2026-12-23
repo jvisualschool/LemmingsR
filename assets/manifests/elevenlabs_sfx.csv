@@ -1,0 +1,47 @@
+파일명,효과음 ID,이름,길이(초),피크(dBFS),출처,재생 시점,SHA-256
+sfx_ui_select_01.wav,ui_select,기술 버튼 선택,0.090,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",기술 카드를 고르는 순간,bb0761969f5dfe25d696585c7b45913aa5f057c5aae54ca0cadc43c2468aec6f
+sfx_hatch_open_01.wav,hatch_open,입구 개방,3.000,-4.00,"ElevenLabs Sound Effects v3, 신규 생성",스테이지의 레밍 출입구가 열리기 시작할 때,2db749da9eb6551c7ce684e31f6a52af928d9f45b1259ac9595f74132283d6b3
+sfx_start_call_01.wav,start_call,출발 기합,0.540,-7.00,"ElevenLabs Sound Effects v3, 신규 생성",스테이지 시작 신호,95f28cdcd41c730b4010af85d810bf306fbd40837edfc01c8cd339e260f2556d
+sfx_skill_assign_01.wav,skill_assign,기술 배정 성공,0.282,-1.30,프로젝트 오리지널 신스 합성,체크 표시와 동시에 밝게 올라가는 세 음을 재생,17ba9d82f7a51dd98795f99d40ba10b2832701863f7924b14f5e4426b174c330
+sfx_skill_beep_01.wav,skill_beep,기술 배정 성공 벨 배음,0.282,-15.00,프로젝트 오리지널 신스 합성,기술 배정 성공음의 마지막 음에 짧은 벨 배음을 더함,070e4dc08de0872b4d7a63bb606e5250e6e567c60808b60909e777321c03406f
+sfx_skill_denied_01.wav,skill_denied,기술 배정 거절,0.180,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",선택한 캐릭터에 기술을 배정할 수 없을 때,e56b97f3307c76b909467b5ca802b3484ed4569eed9c5723696812a0e51b17c5
+sfx_boot_step_01.wav,boot_step,장화 발걸음,0.100,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",화면 안을 걷는 캐릭터의 발 디딤. 겹치는 군중 소리는 합쳐 재생,5ebcf78f3659adf08d78c68628a880302482b4d0b45db4c063722079fa45bff4
+sfx_boot_step_02.wav,boot_step,장화 발걸음,0.100,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",화면 안을 걷는 캐릭터의 발 디딤. 겹치는 군중 소리는 합쳐 재생,6c2bf1f62614252b50c467d991c4010b44f9f99e7b9b88a4ebc2dc0c66ad7e78
+sfx_boot_step_03.wav,boot_step,장화 발걸음,0.100,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",화면 안을 걷는 캐릭터의 발 디딤. 겹치는 군중 소리는 합쳐 재생,247b0307b07b83acee5334381de9028681083443265dbc8f5010f5730f2dffaa
+sfx_climb_grip_01.wav,climb_grip,등반 손짚기,0.150,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",벽을 오르거나 턱 위로 올라설 때 손을 짚는 동작,eb22e3eeb244dde6ddc46c7cd5b082c43997fe9665ee48e6aab9a56521e8020f
+sfx_ledge_land_01.wav,ledge_land,안전한 착지,0.150,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본","낙하, 활공, 점프 또는 기어오르기에서 걷기로 전환할 때",ac9a6e22ae3591fe27ee2ecdb306132a0dc13f4511ce2511dd46e7a8cc640279
+sfx_umbrella_open_01.wav,umbrella_open,우산 펼침,0.300,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",우산 활공에 진입하는 순간,0b313c4df3e3962e9fd620bfb38f3dee1611f42b54280389f1efe2b34c03ebd5
+sfx_umbrella_thrust_01.wav,umbrella_thrust,우산 역추진,1.200,-3.40,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",화면 안의 활공 캐릭터가 약 1초 안에 착지할 구간에서 반복. 착지하거나 일시정지하면 멈춤,9b376dd48c061a27bb675cafca21c61ed87cb16c092cb5351ddad27aa9bf9ce4
+sfx_dig_soil_01.wav,dig_soil,수직 땅파기,0.320,-6.00,"ElevenLabs Sound Effects v3, 신규 생성",삽으로 실제 흙 픽셀이 제거될 때,6f2188a479f92634b7eb4c45c4922b035d82ba0f31f7f47f3b0a58f4caea086a
+sfx_bash_hit_01.wav,bash_hit,수평 굴착,0.250,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",배셔가 옆으로 실제 지형을 깎을 때,1385f18988ab91c53cbdd2d0f16136b8dcea0ccbdafac152721491f4688bda57
+sfx_bash_hit_02.wav,bash_hit,수평 굴착,0.250,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",배셔가 옆으로 실제 지형을 깎을 때,45d176a2e2f48a3618e7244a0ed366be6841c3b1eb057bf81cc4b7e72a99099a
+sfx_mine_hit_01.wav,mine_hit,대각선 굴착,0.290,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",마이너가 곡괭이로 실제 지형을 깎을 때,231a96254ca8f3a82fbb82db5adb3646fc9a72a10313acc2132a812689e673bd
+sfx_mine_hit_02.wav,mine_hit,대각선 굴착,0.290,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",마이너가 곡괭이로 실제 지형을 깎을 때,ebfad29c8f642b4e14e182bb9f3d936099b3337db910e838b012b9d038345f61
+sfx_steel_hit_01.wav,steel_hit,강철 타격,0.270,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",굴착 도구가 파괴할 수 없는 강철에 닿을 때,ec5cf64414290661b26d8be3b8e40c7e30e9e79d933ca18cbdccf5fdf4b20596
+sfx_steel_hit_02.wav,steel_hit,강철 타격,0.270,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",굴착 도구가 파괴할 수 없는 강철에 닿을 때,4425719f5f36baffabb72989afff684c95f44c06123f2134ca5506645ad244d1
+sfx_brick_place_01.wav,brick_place,벽돌 놓기,0.160,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",빌더가 지형에 새 계단 블록을 추가할 때,bb4500738dd2935a83e5834ca81064f0be67f8cf5f069e14c9e3ed94f64147c3
+sfx_builder_warn_01.wav,builder_warn,계단 소진 경고,0.130,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",빌더가 마지막 계단들을 놓기 시작할 때,bb6b1648da4a6e4bd6d14aa520e0f26652cafc9f7a26eb6b9cfa2e7075c3122e
+sfx_stop_sign_01.wav,stop_sign,길 막기 표지판,0.210,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",블로커가 정지 표지판을 들고 길 막기에 들어갈 때,2ea7d3b36158279379e40c4f3b3e8c22882e8667cc81a76a1d358d8aaa33bba1
+sfx_nuke_arm_01.wav,nuke_arm,전체 폭발 확정음,0.280,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",전체 폭발 명령이 실행될 때,bce2a277a1a3fc677db1bf3fa72dbb0b0144d4218c68f64da70bab48cc056415
+sfx_bomb_tick_01.wav,bomb_tick,초읽기 틱,0.070,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본","초읽기 숫자가 바뀔 때. 3, 2, 1에서는 경고 비프 사용",9a8f9f15f7ce0652b769c3672f5a9eace35e75beee5a09d10623f01859a5ccae
+sfx_bomb_beep_01.wav,bomb_beep,마지막 3초 비프,0.130,-8.00,"ElevenLabs Sound Effects v3, 신규 생성","초읽기 숫자가 3, 2, 1로 바뀔 때",a9e653dc49ce04ed3d23b05a97030258b160417f7ce6d6a9df51ce9fb4098101
+sfx_bomb_react_01.wav,bomb_react,폭발 직전 기합,0.440,-7.00,"ElevenLabs Sound Effects v3, 신규 생성",폭발 직전에 레밍이 머리를 감쌀 때,fa8c5b0123c0c596b79d20bc7d0dc079f4e957ad37d2aeb852817d5f13e44c2e
+sfx_blast_01.wav,blast,폭발 순간,0.850,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",폭발이 시작되는 프레임,7e3dacc23a435cf0954cf3d07e5de01d283ed73868f91b34d1a855095ddc0df8
+sfx_blast_02.wav,blast,폭발 순간,0.850,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",폭발이 시작되는 프레임,0ffd397680330525369fbaf45720312141be72220828405d852bac3d031c4b18
+sfx_blast_body_01.wav,blast_body,폭발 저음 충격,0.680,-8.00,"ElevenLabs Sound Effects v3, 신규 생성",폭발 시작음과 동시에 얹는 저음,6e13f3d718c29ed2cfb7452e4e19f2e012764c8175140632f52c043312628b7b
+sfx_blast_debris_01.wav,blast_debris,폭발 잔해,0.390,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",폭발 시작 180 ms 뒤 잔돌이 흩어지는 소리,f2cda92e03d772d4743b4ed0b6e0909e3906ddaa3b03d99a488d88df37a50b37
+sfx_water_splash_01.wav,water_splash,입수 물보라,0.540,-3.80,ElevenLabs 입수음과 동일 캐릭터 음성의 짧은 비명을 편집해 합성,입수와 동시에 물이 튀고 바로 짧게 외칩니다.,5c636d2e81116a7f91f5eec3a379bac807831fbf0e7f752115260ddc02799e16
+sfx_water_splash_02.wav,water_splash,입수 물보라,0.540,-3.80,ElevenLabs 입수음과 동일 캐릭터 음성의 짧은 비명을 편집해 합성,입수와 동시에 물이 튀고 바로 짧게 외칩니다.,987c75ea2fc1ae076bc3bebff1cb2e76750981b7872069a36f4ba20974dac11d
+sfx_underwater_bubble_01.wav,underwater_bubble,물속 기포,0.550,-2.80,ElevenLabs 물속 기포를 앞으로 당기고 저중역을 강조해 편집,입수 170 ms 뒤 물속에서 낮게 꼬르륵 이어집니다.,268210a21e9f05c1e991e3d9cd39af0e19c4a38474bed0134c7a602565de026d
+sfx_vaporize_01.wav,vaporize,불에 닿아 소멸,0.640,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",레밍이 소멸 동작에 들어갈 때,be06614dc9896d476e588c3322ad7b498b4bef29416cd610311d8de83530f8c8
+sfx_trap_06_01.wav,trap_06,함정 06 전기 방전,0.580,-2.10,오리지널 합성 (iMovie Electricty Surge 참고),짧고 거친 방전 뒤 낮은 전류음이 남습니다.,354a712330bfd1d2f5ea99b2180de05a987c1b13773850a8cf649957eaf64a62
+sfx_trap_07_01.wav,trap_07,함정 07 낙석 충격,0.780,-2.10,오리지널 합성 (iMovie Booming Rumble 참고),첫 충격에 이어 낮은 바위 굴림과 파편음이 이어집니다.,8b8277dd2e1c71d567681175d9f78a82c54f92446d0e2b69d8e3e9ec11d9b9b6
+sfx_trap_09_01.wav,trap_09,함정 09 도르래 작동,0.760,-2.10,오리지널 합성 (iMovie Hydraulics Engaged 참고),녹슨 기어가 끽끽거리며 돌다가 짧게 걸립니다.,2424af3a29e216dd478b3ec8340c4a4ebf216a9e7f87aad74ef7308ec6dc398f
+sfx_trap_14_01.wav,trap_14,함정 14 10톤 추 낙하,0.880,-2.10,오리지널 합성 (iMovie Alien Impact 참고),쇠사슬 소리 직후 낮고 묵직한 충격이 울립니다.,4a163ef0c82a327126d7833c3bdd20fa864e9a08efdf81eaf5d98fe4d82ff51e
+sfx_trap_15_01.wav,trap_15,함정 15 금속 턱 닫힘,0.570,-2.10,오리지널 합성 (iMovie Slamming Metal Lid 참고),금속 턱이 날카롭게 맞물리고 짧은 진동이 남습니다.,dc01ec3f9d5c2e79f42e4f60b08d78873dbf7c4fd3f9d224bd7e5a826107eb8d
+sfx_exit_cheer_01.wav,exit_cheer,개별 레밍 탈출 환호,0.540,-6.00,"ElevenLabs Sound Effects v3, 신규 생성",레밍이 출구에 진입해 구조될 때,d0a04274b698188936402103385b2dd9589d59bf346f069687afdfa8a5c175d7
+sfx_exit_stairs_01.wav,exit_stairs,출구 안 계단 발소리,0.330,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",탈출 환호 100 ms 뒤,d8f1429422b503e5da93391321b0f185c99ca6663486d9f676559fb7e2be5571
+sfx_result_win_01.wav,result_win,스테이지 클리어,0.930,-5.00,"ElevenLabs Sound Effects v3, 신규 생성",목표 구조율을 충족한 결과창이 뜰 때,85afa53c5c94caa81a2f9ac1a7a5b97f4a96737c0e908419bc77a90d4f75f02e
+sfx_result_loss_01.wav,result_loss,스테이지 실패,0.790,-6.00,"ElevenLabs Sound Effects v3, 신규 생성",목표 구조율에 미달한 결과창이 뜰 때,6b131b95c541ecd6134f998dd46c0e5bc6a03ee4854ec9b507d66cd88e797a41
+sfx_victory_dance_01.wav,victory_dance,승리 춤 박수,0.330,-3.00,"ElevenLabs Sound Effects, 프로젝트 기존 제작본",클리어 결과음 380 ms 뒤 한 번 재생,2d540f50f17d09c28a63647a3bcf03ee1257df61b9c20a93e7d9cf9e3526d156
+sfx_fatal_fall_01.wav,fatal_fall,치명적 낙하,3.180,-3.50,"ElevenLabs Sound Effects v3, 신규 생성 후 두 소리를 한 파일로 편집",공중에서 비명이 나고 지면 접촉 순간 충격이 나도록 한 파일로 편집합니다.,88f869936708389982d5026fa9be762c87774768ed16b8f2d28be4d3db5573c6

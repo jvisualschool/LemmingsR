@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="robots" content="noindex, nofollow">
+    <title>배경음악 듣기 | Lemmings R</title>
+    <link rel="icon" href="./favicon.ico">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./music.css">
+    <script type="module" src="./music.js"></script>
+</head>
+<body>
+<main class="jukebox">
+    <div class="music-heading">
+        <a href="./settings.html" aria-label="설정으로 돌아가기" title="설정으로 돌아가기"><svg aria-hidden="true"><use href="./lucide.svg#arrow-left"></use></svg></a>
+        <h1>배경음악 듣기</h1>
+        <span id="count" aria-live="polite"></span>
+        <label class="search">
+            <svg aria-hidden="true"><use href="./lucide.svg#search"></use></svg>
+            <input id="query" type="search" placeholder="곡명 또는 스테이지" aria-label="곡명 또는 스테이지 검색" autocomplete="off">
+        </label>
+    </div>
+    <section class="deck" aria-label="음악 플레이어" hidden>
+        <div class="now" aria-live="polite">
+            <span id="stage"></span>
+            <strong id="song"></strong>
+        </div>
+        <div class="transport">
+            <button id="previous" aria-label="이전 곡" title="이전 곡"><svg aria-hidden="true"><use href="./lucide.svg#step-forward"></use></svg></button>
+            <button id="toggle" aria-label="재생"><svg aria-hidden="true"><use href="./lucide.svg#play"></use></svg></button>
+            <button id="next" aria-label="다음 곡" title="다음 곡"><svg aria-hidden="true"><use href="./lucide.svg#step-forward"></use></svg></button>
+        </div>
+        <div class="volume">
+            <button id="mute" aria-label="음소거"><svg aria-hidden="true"><use href="./lucide.svg#volume-2"></use></svg></button>
+            <input type="range" id="volume" aria-label="음량" min="0" max="100">
+        </div>
+        <div class="timeline">
+            <span id="elapsed">0:00</span>
+            <input type="range" id="seek" aria-label="재생 위치" min="0" value="0" step="0.1" disabled>
+            <span id="duration">0:00</span>
+        </div>
+        <audio id="audio" preload="none"></audio>
+    </section>
+    <nav id="ranks" aria-label="난이도별 곡 목록"></nav>
+    <p id="status" role="status">곡 목록을 불러오는 중입니다.</p>
+    <ol id="tracks" aria-label="배경음악 목록"></ol>
+    <template id="row">
+        <li>
+            <button class="track" aria-pressed="false">
+                <svg aria-hidden="true"><use href="./lucide.svg#play"></use></svg>
+                <span class="stage"></span>
+                <span class="title"></span>
+                <span class="english" lang="en"></span>
+            </button>
+        </li>
+    </template>
+</main>
+</body>
+</html>

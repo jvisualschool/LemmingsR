@@ -1,0 +1,33 @@
+Original Lemmings DOS data / 레밍스 원본 DOS 데이터
+
+English
+
+The original Lemmings was developed by DMA Design. The original manual
+credits the copyright as © 1991 Psygnosis Ltd.
+
+This notice covers the 28 original DOS VGA files in game/data, including
+the DAT files and VGALEMMI.EXE. For the exact filenames and SHA-256 hashes,
+see game/data/FILES.txt and game/GAME-DATA.json.
+
+The project's MIT license applies to project-authored software.
+The original DOS files, level layouts, graphics, sounds and game marks
+are outside that license. This notice credits the original work.
+Any further redistribution of those files is subject to the applicable
+rights and license terms.
+
+한국어
+
+원작 레밍스는 DMA Design이 개발했습니다. 당시 원본 설명서의 저작권
+표기는 © 1991 Psygnosis Ltd.입니다.
+
+이 고지는 game/data에 들어 있는 원본 DOS VGA 파일 28개에 적용됩니다.
+여기에는 DAT 파일과 VGALEMMI.EXE가 포함됩니다. 정확한 파일명과
+SHA-256 값은 game/data/FILES.txt와 game/GAME-DATA.json을 참고하세요.
+
+프로젝트의 MIT 라이선스는 프로젝트에서 작성한 소프트웨어에 적용됩니다.
+원본 DOS 파일, 레벨 구성, 그래픽, 소리와 게임 상표는 적용 범위 밖에
+있습니다. 이 문서는 원작과 권리의 출처를 밝힙니다. 원본 파일의 재배포에는
+해당 권리와 이용 조건이 적용됩니다.
+
+Original manual, page 18 / 원본 설명서 18쪽
+https://www.dosdays.co.uk/media/games/lemmings/Lemmings%20-%20Manual.pdf#page=18

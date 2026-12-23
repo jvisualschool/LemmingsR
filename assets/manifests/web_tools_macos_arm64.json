@@ -1,0 +1,16 @@
+{
+  "version": "0.2.129",
+  "platform": "aarch64-apple-darwin",
+  "release": "https://github.com/wasm-bindgen/wasm-bindgen/releases/tag/0.2.129",
+  "archive": {
+    "url": "https://github.com/wasm-bindgen/wasm-bindgen/releases/download/0.2.129/wasm-bindgen-0.2.129-aarch64-apple-darwin.tar.gz",
+    "size": 7925587,
+    "sha256": "81d4a23d56b3c3eb8187658329116d50e0b228a93b343825fb71f70179051cd1"
+  },
+  "binary": {
+    "member": "wasm-bindgen-0.2.129-aarch64-apple-darwin/wasm-bindgen",
+    "size": 6921856,
+    "sha256": "6ad2f953d8abcb36d6b084df221fb2f0716217854c1b8df938aa2f5678d1b948"
+  },
+  "source": "Official release archive checked against GitHub release API SHA-256; binary hash computed after verification."
+}

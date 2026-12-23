@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>오디오 라이선스 | Lemmings R</title>
+    <link rel="license" href="./LICENSE">
+    <link rel="alternate" type="application/json" href="./audio-source.json">
+    <link rel="icon" href="./favicon.ico">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./audio-license.css?v=3">
+    <script type="module" src="./audio-license.js?v=2"></script>
+</head>
+<body>
+<main class="license audio-library">
+    <a class="audio-back" href="./settings.html?v=2">
+        <svg aria-hidden="true"><use href="./lucide.svg#arrow-left"></use></svg>
+        설정으로 돌아가기
+    </a>
+    <h1>오디오 라이선스</h1>
+    <div class="credit-row">
+        <dl class="audio-credits">
+            <div><dt>제작자</dt><dd>Jinho Jung</dd></div>
+            <div><dt>AI+Tool</dt><dd>Gemini 4 Neon + Logic Pro 13</dd></div>
+        </dl>
+        <nav class="credit-links" aria-label="관련 파일">
+            <a href="./THIRD_PARTY_NOTICES.txt" title="제3자 고지" aria-label="제3자 고지"><svg aria-hidden="true"><use href="./lucide.svg#info"></use></svg></a>
+            <a href="./LGPL-2.1-or-later.txt" title="Nuked-OPL3 LGPL 2.1" aria-label="Nuked-OPL3 LGPL 2.1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5z M14 3v5h5 M9 12h6 M9 16h5"/></svg></a>
+            <a href="./audio-source.tar.gz" title="소스 다운로드" aria-label="소스 다운로드"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12 M7 10l5 5 5-5 M4 15v5h16v-5"/></svg></a>
+        </nav>
+    </div>
+
+    <section aria-labelledby="stage-music-heading">
+        <div class="stage-music-heading">
+            <h2 id="stage-music-heading">스테이지 음악</h2>
+            <span id="music-count"></span>
+        </div>
+        <p id="music-load-status" role="status">곡 목록을 불러오는 중입니다.</p>
+        <nav id="music-ranks" class="music-ranks" aria-label="난이도별 곡 목록" hidden></nav>
+        <div class="music-preview" id="music-preview" hidden>
+            <p id="music-current" aria-live="polite">
+                <span id="music-current-stage" lang="en"></span>
+                <span lang="ko"></span>
+                <span class="music-title-en" lang="en"></span>
+            </p>
+            <audio id="stage-audio" controls preload="none" aria-label="스테이지 음악 미리 듣기"></audio>
+            <p id="music-play-status" class="music-status" role="status" hidden></p>
+        </div>
+        <div id="music-tracks" class="music-tracks"></div>
+    </section>
+
+    <template id="music-track">
+        <li>
+            <button class="music-track" type="button" aria-pressed="false">
+                <span class="music-stage"></span>
+                <span class="music-title">
+                    <span lang="ko"></span>
+                    <span class="music-title-en" lang="en"></span>
+                </span>
+                <svg class="music-play" aria-hidden="true"><use href="./lucide.svg#play"></use></svg>
+                <svg class="music-pause" aria-hidden="true"><use href="./lucide.svg#pause"></use></svg>
+            </button>
+        </li>
+    </template>
+</main>
+</body>
+</html>

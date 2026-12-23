@@ -1,0 +1,89 @@
+.icon-control {
+    display: inline-grid;
+    place-items: center;
+    position: relative;
+    flex: none;
+    box-sizing: border-box;
+    width: 44px;
+    min-height: 44px;
+    padding: 0;
+    color: var(--text);
+    background: var(--control);
+    border: 1px solid var(--control-border);
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.icon-control svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.icon-control.primary { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
+.icon-control:hover { background: var(--control-hover); }
+.icon-control.primary:hover { background: var(--accent-hover); }
+.icon-control:disabled { opacity: .42; cursor: default; }
+.icon-control:focus-visible { outline: 2px solid var(--accent-hover); outline-offset: 3px; }
+.icon-control[data-tooltip]:not(:disabled):is(:hover, :focus-visible)::after {
+    content: attr(data-tooltip);
+    position: absolute;
+    z-index: 5;
+    inset-block-end: calc(100% + 7px);
+    inset-inline-start: 50%;
+    transform: translateX(-50%);
+    display: block;
+    border: 1px solid #595959;
+    border-radius: 6px;
+    padding: 5px 7px;
+    background: #161616;
+    color: #fff;
+    font: 500 12px/1.4 system-ui, sans-serif;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.game-menu .icon-control[data-tooltip]:not(:disabled):is(:hover, :focus-visible)::after {
+    inset-block: calc(100% + 7px) auto;
+}
+.game-menu #settings[data-tooltip]:is(:hover, :focus-visible)::after {
+    inset-inline: auto 0;
+    transform: none;
+}
+.game-image-control::before, .result-stat-icon {
+    content: "";
+    display: block;
+    width: 32px;
+    height: 32px;
+    background-image: url("./game-ui-icons.webp");
+    background-size: 400% 400%;
+    background-position: var(--game-icon-x) var(--game-icon-y);
+    background-repeat: no-repeat;
+    pointer-events: none;
+}
+.result-actions .game-image-control::before { width: 37px; height: 37px; }
+[data-icon="volume-2"] { --game-icon-x: 0%; --game-icon-y: 0%; }
+[data-icon="volume-x"] { --game-icon-x: 33.333%; --game-icon-y: 0%; }
+[data-icon="maximize"] { --game-icon-x: 66.667%; --game-icon-y: 0%; }
+[data-icon="minimize"] { --game-icon-x: 100%; --game-icon-y: 0%; }
+[data-icon="settings"] { --game-icon-x: 0%; --game-icon-y: 33.333%; }
+[data-icon="list-music"] { --game-icon-x: 33.333%; --game-icon-y: 33.333%; }
+[data-icon="arrow-left"] { --game-icon-x: 66.667%; --game-icon-y: 33.333%; }
+[data-icon="step-forward"] { --game-icon-x: 100%; --game-icon-y: 33.333%; }
+[data-icon="folder-open"] { --game-icon-x: 0%; --game-icon-y: 66.667%; }
+[data-icon="rescued-rate"] { --game-icon-x: 33.333%; --game-icon-y: 66.667%; }
+[data-icon="target"] { --game-icon-x: 66.667%; --game-icon-y: 66.667%; }
+[data-icon="time"] { --game-icon-x: 100%; --game-icon-y: 66.667%; }
+[data-icon="log-out"] { --game-icon-x: 0%; --game-icon-y: 100%; }
+[data-icon="rotate-ccw"] { --game-icon-x: 33.333%; --game-icon-y: 100%; }
+[data-icon="rescued-count"] { --game-icon-x: 66.667%; --game-icon-y: 100%; }
+
+@media (hover: none) {
+    .result-actions .icon-control[data-tooltip]:is(:hover, :focus-visible)::after { display: none; }
+}
+
+#sound[data-icon="volume-x"]:enabled { border-color: var(--accent); }
+#sound[data-icon="volume-x"]:enabled::before {
+    animation: sound-muted-blink 1.4s ease-in-out infinite;
+}
+@keyframes sound-muted-blink {
+    50% { opacity: .25; }
+}
+@media (prefers-reduced-motion: reduce) {
+    #sound[data-icon="volume-x"]:enabled::before { animation: none; }
+}

@@ -1,0 +1,48 @@
+filename,ID,variant,group,target_s,actual_s,peak_dBFS,place_section,source,method
+sfx_ui_select_01.wav,ui_select,1,A,0.09,0.09,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_hatch_open_01.wav,hatch_open,1,A,0.65,0.65,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_start_call_01.wav,start_call,1,A,0.45,0.45,-3.0,A,google/gemini-3.8-flash-tts,generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_skill_assign_01.wav,skill_assign,1,A,0.15,0.15,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_skill_denied_01.wav,skill_denied,1,A,0.18,0.18,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_bomb_react_01.wav,bomb_react,1,A,0.38,0.38,-3.0,A,google/gemini-3.8-flash-tts,generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_builder_warn_01.wav,builder_warn,1,A,0.13,0.13,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_steel_hit_01.wav,steel_hit,1,A,0.27,0.27,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_steel_hit_02.wav,steel_hit,2,A,0.27,0.27,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_blast_01.wav,blast,1,A,0.85,0.85,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_blast_02.wav,blast,2,A,0.85,0.85,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_vaporize_01.wav,vaporize,1,A,0.64,0.64,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_exit_cheer_01.wav,exit_cheer,1,A,0.37,0.37,-3.0,A,google/gemini-3.8-flash-tts,generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_exit_cheer_02.wav,exit_cheer,2,A,0.37,0.37,-3.0,A,google/gemini-3.8-flash-tts,generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_water_splash_01.wav,water_splash,1,A,0.54,0.54,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_water_splash_02.wav,water_splash,2,A,0.54,0.54,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_fall_splat_01.wav,fall_splat,1,A,0.36,0.36,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_fall_splat_02.wav,fall_splat,2,A,0.36,0.36,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_dig_soil_01.wav,dig_soil,1,A,0.27,0.315,-1.5,A,original procedural foley,tools/explorer_dig_foley.py; damped earth impact and scattered clods
+sfx_dig_soil_02.wav,dig_soil,2,A,0.27,0.334,-1.5,A,original procedural foley,tools/explorer_dig_foley.py; damped earth impact and scattered clods
+sfx_dig_soil_03.wav,dig_soil,3,A,0.27,0.308,-1.5,A,original procedural foley,tools/explorer_dig_foley.py; damped earth impact and scattered clods
+sfx_trap_06_01.wav,trap_06,1,A,0.31,0.31,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_trap_07_01.wav,trap_07,1,A,0.45,0.45,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_trap_09_01.wav,trap_09,1,A,0.34,0.34,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_trap_14_01.wav,trap_14,1,A,0.49,0.49,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_trap_15_01.wav,trap_15,1,A,0.46,0.46,-3.0,A,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_boot_step_01.wav,boot_step,1,B,0.1,0.1,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_boot_step_02.wav,boot_step,2,B,0.1,0.1,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_boot_step_03.wav,boot_step,3,B,0.1,0.1,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_ledge_land_01.wav,ledge_land,1,B,0.15,0.15,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_climb_grip_01.wav,climb_grip,1,B,0.15,0.15,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_bash_hit_01.wav,bash_hit,1,B,0.25,0.25,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_bash_hit_02.wav,bash_hit,2,B,0.25,0.25,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_mine_hit_01.wav,mine_hit,1,B,0.29,0.29,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_mine_hit_02.wav,mine_hit,2,B,0.29,0.29,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_brick_place_01.wav,brick_place,1,B,0.16,0.16,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_stop_sign_01.wav,stop_sign,1,B,0.21,0.21,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_umbrella_open_01.wav,umbrella_open,1,B,0.3,0.3,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_umbrella_thrust_01.wav,umbrella_thrust,1,B,1.2,1.2,-3.0,B,elevenlabs/sound-effects (continuous bed),generated; 85Hz HPF; -3dB shelf @5kHz; 60ms seamless crossfade loop; peak -3dBFS
+sfx_underwater_bubble_01.wav,underwater_bubble,1,B,0.55,0.55,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_bomb_tick_01.wav,bomb_tick,1,B,0.07,0.07,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_blast_debris_01.wav,blast_debris,1,B,0.39,0.39,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_exit_stairs_01.wav,exit_stairs,1,B,0.33,0.33,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_nuke_arm_01.wav,nuke_arm,1,B,0.28,0.28,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_result_win_01.wav,result_win,1,B,0.72,0.72,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_result_loss_01.wav,result_loss,1,B,0.54,0.54,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
+sfx_victory_dance_01.wav,victory_dance,1,B,0.33,0.33,-3.0,B,elevenlabs/sound-effects (text-to-SFX),generated; trimmed to first material sample +2ms; 85Hz HPF; -3dB shelf @5kHz; DC removal; fades 2/4ms; peak -3dBFS
