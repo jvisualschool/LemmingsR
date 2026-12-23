@@ -1,95 +1,101 @@
-# Lemmings R 0.9.1
+# Lemmings R
 
-English | [한국어](README.ko.md) &nbsp; / &nbsp; [Live demo](https://jvisualschool.github.io/ohmylemmings/) &nbsp; / &nbsp; [Play online](https://jvibeschool.org/LemmingsR/) &nbsp; / &nbsp; [Download for PC](#download-for-pc) &nbsp; / &nbsp; [120-stage guide](guide/stages.md)
+English　|　[한국어로 읽기](README.ko.md)　|　Version 0.9.1
 
-Ten little walkers drop into a cave. The exit is one floor below them, and no one knows when to stop walking. Pick a digger and decide where to break through.
+## [▶ Play in your browser](https://jvisualschool.github.io/LemmingsR/)
 
-![Lemmings R start screen with the yellow Start button at the bottom](guide/splash.png)
+[Download for Windows and Mac](https://github.com/jvisualschool/LemmingsR/releases/download/v0.9.1/LemmingsR-0.9.1-Portable.zip)　 / 　[First rescue](#your-first-rescue)　 / 　[120 stage hints](guide/stages.md)　 / 　[Listen to the music](https://jvisualschool.github.io/LemmingsR/music.html)
 
-Lemmings R builds on [Oh My Lemmings by Edward Kim and contributors](https://github.com/edwardkim/ohmylemmings). This edition adds backpack-wearing characters, a visual stage selector and a different recording for every stage. Jinho Jung handled character modeling, rigging, animation, UI, BGM and sound design. [Full credits and rights](CREDITS-AND-RIGHTS.md)
+Ten little walkers are about to drop into a cave. They walk on their own, even when the floor runs out. You choose who gets a job and when. Can you get all ten to the door with a single click?
 
-## Download for PC
+<a href="https://jvisualschool.github.io/LemmingsR/"><img src="guide/splash.png" alt="Play Lemmings R. The yellow Start button is at the bottom of the picture." width="740"></a>
 
-The [online game](https://jvibeschool.org/LemmingsR/) is the quickest way to try it. For offline play, use this repository’s portable release. The ZIP includes the launcher, all 28 original DOS VGA files, 120 stage tracks and the pause theme. Once extracted, the game runs offline in your browser.
-
-1. On this repository’s GitHub home page, open [Releases] and choose the latest release with an [Assets] section. Look for `LemmingsR-0.9.1-Portable.zip`. If the file is not listed yet, use the online game. GitHub’s [Source code] and [Code → Download ZIP] downloads are for developers.
-2. Save the ZIP. In File Explorer, right-click it and select [Extract All]. Allow about 1.5 GB of free space for the download and the extracted files. Open the extracted `LemmingsR` folder.
-3. On a 64-bit Intel or AMD Windows PC, double-click `Play.exe`. Keep its window open. If the browser does not open automatically, paste the full address beginning with `http://127.0.0.1` from that window into Chrome or Edge.
-4. Wait for the yellow [게임 시작] button and click it to start. When you finish, close the game tab and press [Ctrl + C] in the launcher window.
-
-The launcher reads the DOS files directly from `game/data`. For the inventory, open `game/data/FILES.txt`.
-
-<details>
-<summary>Mac, Linux or a blocked launcher</summary>
-
-Apple silicon Macs can use `Play-Mac` in the extracted folder. Both launchers are unsigned. Only run a download you trust. If the system blocks the launcher, you can use an installed Python 3 instead. Open a terminal in the extracted folder that contains `game` and run the line for your system.
-
-Windows
-
-```powershell
-py -3 -m http.server 8081 --bind 127.0.0.1 --directory game
-```
-
-macOS or Linux
-
-```sh
-python3 -m http.server 8081 --bind 127.0.0.1 --directory game
-```
-
-Open [the local game](http://127.0.0.1:8081/) while the command is running. If port 8081 is busy, change it to 8082 in both the command and address. Stop with [Ctrl + C].
-
-</details>
+Click the picture, wait for the yellow [게임 시작] (Start) button, then press it. You can play without installing anything. The menus are in Korean. The pictures below show exactly what to look for.
 
 ## Your first rescue
 
-![Fun 01 in play. The hatch is above the walkers, the exit is below to the right and Digger is selected in orange.](guide/play.png)
+Fun 01 / JUST DIG! gives you five minutes. Saving one of the ten is enough. Try for all ten when you're ready.
 
-1. Start on [Fun 01 / JUST DIG!]. Find the door with two flames in the lower passage.
-2. Click [Digger] on the bottom bar or press [D]. Wait until the first walker is on solid ground above the passage. Click the walker. A green check confirms the assignment.
-3. Watch the tunnel open. Walkers following the same path can drop through it. You only need to save one of ten in five minutes. Try saving all ten on your next run.
+![The first cave. Walkers drop onto the upper floor. The exit is in the lower right.](guide/play.png)
 
-The number on each skill is how many assignments remain. Click inside the game before using the keyboard. [Space] pauses or resumes, [R] restarts, and [Enter] advances after a win. Use [←] and [→] to scroll. [↑] and [↓] change the speed of the whole game in 10% steps from 50% to 200%.
+| 1. Find the exit | 2. Pick Digger | 3. Click a walker |
+| :---: | :---: | :---: |
+| <img src="guide/goal.png" width="215" alt="Stone doorway with two flames"> | <img src="guide/digger.png" width="76" alt="Digger card with D in its top corner"> | <img src="guide/assign.png" width="215" alt="Check mark over a walker"> |
+| See the torches below? You need a passage down to that floor. | Click the shovel near the right end of the bottom bar, or press [D]. | Wait for the first walker to land. Click them a few steps to the right of the hatch. A check mark means it worked. |
 
-| Key | Skill | What to try |
+| Watch the floor | Watch the door |
+| :---: | :---: |
+| <img src="guide/tunnel.png" width="320" alt="The digger starts a vertical shaft"> | <img src="guide/rescue.png" width="360" alt="The results show 10 rescued out of 10"> |
+| One digger opens a path for the whole group. Let the others follow. | At Level complete, press [Enter] for the next puzzle or [R] to try again. |
+
+Missed the walker? Press [Space] to pause and look around. Press it again to resume. If the game is moving too fast, press [↓] to slow it down.
+
+## Eight jobs, one team
+
+![Eight skill buttons in order from Climber to Digger](guide/skills.png)
+
+Choose a skill, then click a walker. The number tells you how many times you can still use that skill. A zero means you'll need another plan.
+
+| Key | Job | When it helps |
 | --- | --- | --- |
-| [C] | Climber | Send a scout up a vertical wall. |
-| [F] | Floater | Give a walker an umbrella for a long fall. |
-| [E] | Bomber | Open a hole with a timed explosion. You lose that walker. |
-| [K] | Blocker | Turn the others back while you work on a crossing. |
-| [U] | Builder | Begin a staircase just before the edge. |
-| [B] | Basher | Cut horizontally into a wall. |
-| [M] | Miner | Make a downward diagonal tunnel. |
-| [D] | Digger | Dig straight down through the floor. |
+| [C] | Climber | Send one walker up a wall to scout ahead. |
+| [F] | Floater | Give a walker an umbrella before a long fall. Try this in Fun 02. |
+| [E] | Bomber | Blast a gap after a countdown. This costs one walker. |
+| [K] | Blocker | Make the others turn around while you prepare a safe route. |
+| [U] | Builder | Start a staircase a little before the edge. |
+| [B] | Basher | Tunnel straight through a wall. |
+| [M] | Miner | Cut a sloping tunnel down and forward. |
+| [D] | Digger | Dig straight down, just like in the first cave. |
 
-## Pick a stage
+Click inside the game to use the keyboard. [←] and [→] scroll the view. [↑] and [↓] change speed in 10% steps from 50% to 200%. Press [R] to start the stage over.
 
-Click the rank and number at the top right, then choose a rank and one of the 30 numbered pictures. Each picture shows a detail of the terrain. Close the picker with [Esc] to return to your current run. Choosing a different stage starts a new run.
+## Pick a different puzzle
 
-![The Fun selector with four rank tabs and 30 numbered terrain previews](guide/fun.png)
+![Top right controls with Fun 01, speaker, full screen and settings](guide/menu.png)
 
-| Rank | Where to start |
-| --- | --- |
-| [Fun 01–30](guide/stages.md#fun) | Try the first seven lessons, then combine skills in caves and forests. |
-| [Tricky 01–30](guide/stages.md#tricky) | Compare Tricky 15 with Fun 01. The same cave now gives you bombs. |
-| [Taxing 01–30](guide/stages.md#taxing) | Revisit the water crossing in Taxing 29 with just five staircases. |
-| [Mayhem 01–30](guide/stages.md#mayhem) | Take the one-minute challenge in Mayhem 03 or join two groups in the finale. |
+Click [Fun 01] in the top right. Choose a difficulty, then a numbered picture. That starts a new puzzle immediately. Press [Esc] to close the pictures and keep playing your current one.
 
-[The complete stage guide](guide/stages.md) lists every level’s starting conditions, one clue and its music title. For additional reading in Korean, see the [NamuWiki stage list](https://namu.wiki/w/%EB%A0%88%EB%B0%8D%EC%A6%88/%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80%20%EC%9D%BC%EB%9E%8C).
+| [Fun / Learn the jobs](guide/stages.md#fun) | [Tricky / Change the plan](guide/stages.md#tricky) |
+| :--- | :--- |
+| [![Fun, 30 stage previews](guide/fun.png)](guide/stages.md#fun) | [![Tricky, 30 stage previews](guide/tricky.png)](guide/stages.md#tricky) |
+| In Fun 02, give a walker an umbrella on the way down. | Tricky 15 returns to the first cave. This time you only have bombs. |
+| [Taxing / Make each staircase count](guide/stages.md#taxing) | [Mayhem / Race the clock](guide/stages.md#mayhem) |
+| [![Taxing, 30 stage previews](guide/taxing.png)](guide/stages.md#taxing) | [![Mayhem, 30 stage previews](guide/mayhem.png)](guide/stages.md#mayhem) |
+| Compare Tricky 03 with Taxing 29. Can you cross the same water with five staircases instead of forty? | Mayhem 03 gives you one minute to save all 25 walkers. |
 
-## Listen to the music
+[Open the illustrated guide to all 120 stages](guide/stages.md) for a hint, rescue target, time limit and song title for each puzzle. For a longer walkthrough in Korean, see the [NamuWiki stage list](https://namu.wiki/w/%EB%A0%88%EB%B0%8D%EC%A6%88/%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80%20%EC%9D%BC%EB%9E%8C).
 
-Open the gear at the top right and choose [배경음악 듣기] (Music). Search by stage number or song title, select a rank, or click [일시정지] to hear “A Quiet Shelter”. The 120 stage tracks and the pause theme are included in the ZIP. Use [효과음 확인] to try the effects separately.
+## A different tune for every stage
 
-![Music player with the Fun 01 track Shovel Swing playing and a search box in the upper right](guide/music.png)
+Click the gear in the top right. The speaker button turns sound on. Choose [음량 설정] to adjust the volume.
 
-## If you get stuck
+| [Music / 배경음악 듣기](https://jvisualschool.github.io/LemmingsR/music.html) | [Sound effects / 효과음 확인](https://jvisualschool.github.io/LemmingsR/sfx-review/) |
+| :--- | :--- |
+| [![Music player with a stage search box](guide/music.png)](https://jvisualschool.github.io/LemmingsR/music.html) | [![A splash plays alongside the water animation](guide/sounds.png)](https://jvisualschool.github.io/LemmingsR/sfx-review/) |
+| Search 120 tracks by stage or song. Pick [일시정지] for the pause theme, A Quiet Shelter. | Pick one of 41 effects. Press the play button to hear it in time with the action. |
 
-- A blank screen usually means the browser opened a file directly. Close that tab and use the launcher’s address. Keep the entire extracted folder together.
-- If the game is silent, click the speaker beside the stage selector. Check the gear menu under [음량 설정] (Volume) and your browser tab’s mute setting.
-- If the launcher lists missing or incompatible files, extract the full ZIP again and open the launcher from the new folder.
+## Download for PC
 
-## Source and credits
+[Download Lemmings R 0.9.1 for Windows and Mac](https://github.com/jvisualschool/LemmingsR/releases/download/v0.9.1/LemmingsR-0.9.1-Portable.zip) (about 670 MB). Allow 1.5 GB for the download and the extracted folder. The same ZIP works on both platforms and contains the game, music, effects and 28 DOS data files.
 
-This project uses the Rust game core and WebAssembly application from [edwardkim/ohmylemmings](https://github.com/edwardkim/ohmylemmings). Credit for that work goes to Edward Kim and contributors. The [MIT license](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.txt) are included. The original Lemmings was developed by DMA Design. The original manual gives the copyright credit to Psygnosis Ltd. (1991). The bundled DOS files and original game assets are outside the scope of the project’s MIT license. The rights notice covers the 28 files and the scope of the credit. [Original manual, p. 18](https://www.dosdays.co.uk/media/games/lemmings/Lemmings%20-%20Manual.pdf#page=18) | [DOS data rights notice](DOS-DATA-RIGHTS.txt)
+1. Save the ZIP. On Windows, right-click it and choose [Extract All]. On Mac, double-click it. Open the extracted LemmingsR folder.
+2. On Windows with a 64-bit Intel or AMD processor, open `Play.exe`. On a Mac with Apple silicon, open `Play-Mac`. Keep the game folder beside the launcher.
+3. Leave the launcher window open. If your browser doesn't open, copy the full address starting with `http://127.0.0.1` from the window into Chrome or Edge. Click [게임 시작].
+4. When you finish, close the game tab and press [Ctrl + C] in the launcher window.
 
-The portable package includes the OPL license, source archive and rebuild information under `game/`. See `game/audio-license.html` through the local server. The launcher uses Go’s standard library. Its license is in `GO-LICENSE.txt`.
+If you see a security warning, the launchers are unsigned. You can [play in the browser](https://jvisualschool.github.io/LemmingsR/) without changing your security settings. If you downloaded a folder full of code, use the game download above.
+
+<details>
+<summary>Still stuck? Blank screen, missing files or Linux</summary>
+
+Extract the entire ZIP again. Start the launcher from the new folder. Opening the HTML file by itself can leave the screen blank. For Linux or a computer with Python 3 already installed, open START-HERE.txt in the extracted folder for another way to start.
+
+</details>
+
+## Who made it?
+
+Jinho Jung created the backpack character model, rig and animation, redesigned the interface and produced the background music and sound effects. Lemmings R builds on [Oh My Lemmings by Edward Kim and contributors](https://github.com/edwardkim/ohmylemmings), who developed the Rust engine and web app.
+
+DMA Design created the original Lemmings. Its manual credits © 1991 Psygnosis Ltd. The original game, its marks and the DOS files retain their separate rights. The project’s MIT license covers the applicable code. [Full credits](CREDITS-AND-RIGHTS.md) / [DOS data notice](DOS-DATA-RIGHTS.txt) / [Code license](LICENSE) / [Third-party notices](THIRD_PARTY_NOTICES.txt)
+
+[Play Lemmings R](https://jvisualschool.github.io/LemmingsR/)　 / 　[한국어 안내](README.ko.md)　 / 　[Release files](https://github.com/jvisualschool/LemmingsR/releases/tag/v0.9.1)

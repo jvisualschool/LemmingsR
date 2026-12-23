@@ -2,7 +2,7 @@
 
 English / 한국어
 
-Download `LemmingsR-0.9.1-Portable.zip` under [Assets] for offline play. It includes Windows x64 and Apple silicon launchers, the 28 original DOS VGA files, 120 stage tracks, the pause theme “A Quiet Shelter” and illustrated guides in English and Korean. [Live demo](https://jvisualschool.github.io/ohmylemmings/)
+Download `LemmingsR-0.9.1-Portable.zip` under [Assets] for offline play. It includes Windows x64 and Apple silicon launchers, the 28 original DOS VGA files, 120 stage tracks, the pause theme “A Quiet Shelter” and illustrated guides in English and Korean. [Live demo](https://jvisualschool.github.io/LemmingsR/)
 
 1. Extract the full ZIP and open the `LemmingsR` folder.
 2. Open `Play.exe` on Windows or `Play-Mac` on Apple silicon. Keep the launcher window open. The launchers are unsigned. `START-HERE.txt` describes the Python 3 alternative.
@@ -10,7 +10,7 @@ Download `LemmingsR-0.9.1-Portable.zip` under [Assets] for offline play. It incl
 
 ## 한국어
 
-[Assets]에서 `LemmingsR-0.9.1-Portable.zip`을 받아 오프라인으로 플레이하세요. Windows x64와 Apple Silicon Mac용 실행기, 원본 DOS VGA 파일 28개, 스테이지 음악 120곡과 일시정지 음악 〈동굴의 숨〉, 한영 그림 안내서가 들어 있습니다. [웹에서 플레이](https://jvisualschool.github.io/ohmylemmings/)
+[Assets]에서 `LemmingsR-0.9.1-Portable.zip`을 받아 오프라인으로 플레이하세요. Windows x64와 Apple Silicon Mac용 실행기, 원본 DOS VGA 파일 28개, 스테이지 음악 120곡과 일시정지 음악 〈동굴의 숨〉, 한영 그림 안내서가 들어 있습니다. [웹에서 플레이](https://jvisualschool.github.io/LemmingsR/)
 
 1. ZIP을 모두 풀고 `LemmingsR` 폴더를 엽니다.
 2. Windows에서는 `Play.exe`, Apple Silicon Mac에서는 `Play-Mac`을 엽니다. 게임을 하는 동안 실행 창을 열어 두세요. 실행기는 디지털 서명이 없으며 Python 3을 이용하는 방법은 `START-HERE.txt`에 있습니다.

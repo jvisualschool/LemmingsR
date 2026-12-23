@@ -1,95 +1,103 @@
-# Lemmings R 0.9.1
+# Lemmings R
 
-[English](README.md) | 한국어 &nbsp; / &nbsp; [GitHub Pages 데모](https://jvisualschool.github.io/ohmylemmings/) &nbsp; / &nbsp; [웹에서 플레이](https://jvibeschool.org/LemmingsR/) &nbsp; / &nbsp; [PC에 내려받기](#pc에-내려받기) &nbsp; / &nbsp; [120개 스테이지 안내](guide/stages.ko.md)
+[English](README.md)　|　한국어　|　버전 0.9.1
 
-동굴 안으로 레밍 열 마리가 떨어집니다. 출구는 한 층 아래에 있고, 레밍들은 멈출 줄 모르고 걷습니다. 어느 지점에서 바닥을 파야 모두 무사히 내려갈 수 있을까요?
+## [▶ 지금 게임 시작하기](https://jvisualschool.github.io/LemmingsR/)
 
-![아래쪽에 노란 게임 시작 버튼이 있는 Lemmings R 첫 화면](guide/splash.png)
+[윈도우와 Mac용 게임 받기](https://github.com/jvisualschool/LemmingsR/releases/download/v0.9.1/LemmingsR-0.9.1-Portable.zip)　 / 　[첫 구출 따라 하기](#첫-구출-따라-하기)　 / 　[스테이지 120개 힌트](guide/stages.ko.md)　 / 　[음악 듣기](https://jvisualschool.github.io/LemmingsR/music.html)
 
-Lemmings R은 [Edward Kim과 기여자들의 Oh My Lemmings](https://github.com/edwardkim/ohmylemmings) 소스를 바탕으로 만들었습니다. 정진호는 배낭 캐릭터 모델링과 리깅, 애니메이션, UI, BGM, 사운드를 담당했습니다. 스테이지마다 배경음악을 한 곡씩 배정했습니다. [전체 제작 및 권리 고지](CREDITS-AND-RIGHTS.md)
+배낭을 멘 레밍 열 명이 동굴 안으로 떨어집니다. 이 친구들은 발밑에 길이 없어도 계속 걸어요. 누가 어디서 무슨 일을 할지 정해 주는 게 여러분의 역할입니다. 한 명에게만 일을 맡겨 열 명 모두를 구해 볼까요?
 
-## PC에 내려받기
+<a href="https://jvisualschool.github.io/LemmingsR/"><img src="guide/splash.png" alt="레밍스 시작 화면. 아래쪽에 노란 게임 시작 버튼이 있습니다." width="740"></a>
 
-바로 해 보려면 [웹에서 플레이](https://jvibeschool.org/LemmingsR/)를 누르세요. 인터넷 없이 즐기려면 이 저장소의 휴대용 배포 파일을 받으세요. ZIP에는 실행기, 원본 DOS VGA 파일 28개, 스테이지 음악 120곡과 일시정지 음악이 들어 있습니다. 압축을 풀면 브라우저에서 오프라인으로 플레이할 수 있습니다.
+위 그림을 누르면 게임이 열립니다. 화면 아래 노란 [게임 시작] 버튼이 나타나면 눌러 주세요. 따로 설치할 필요가 없습니다.
 
-1. 이 저장소의 GitHub 첫 화면에서 [Releases]를 누르세요. 최신 배포판의 [Assets]를 펼치고 `LemmingsR-0.9.1-Portable.zip`을 찾으세요. 아직 파일이 보이지 않으면 웹에서 먼저 플레이하세요. [Source code]와 [Code → Download ZIP]은 개발자용입니다.
-2. 파일 탐색기에서 내려받은 ZIP을 우클릭하고 [모두 압축 풀기]를 선택하세요. 압축 파일까지 보관하려면 약 1.5GB의 여유 공간을 확보하세요. 압축을 푼 `LemmingsR` 폴더를 엽니다.
-3. 인텔 또는 AMD 64비트 Windows PC에서는 `Play.exe`를 더블클릭하세요. 실행 창은 그대로 두세요. 브라우저가 자동으로 열리지 않으면 창에 표시된 `http://127.0.0.1`로 시작하는 주소 전체를 Chrome이나 Edge에 붙여 넣으세요.
-4. 준비가 끝나면 노란색 [게임 시작] 버튼을 누르세요. 게임을 마칠 때는 브라우저 탭을 닫고 실행 창에서 [Ctrl + C]를 누르세요.
+## 첫 구출 따라 하기
 
-실행기는 `game/data`의 DOS 파일을 읽습니다. 동봉된 파일 목록은 `game/data/FILES.txt`에서 확인할 수 있습니다.
+첫 스테이지는 [Fun 01 / JUST DIG!]입니다. 제한 시간은 5분입니다. 열 명 중 한 명만 구해도 성공이니 천천히 해 보세요.
+
+![위층에서 내려오는 레밍과 오른쪽 아래에 있는 출구](guide/play.png)
+
+| 1. 출구를 찾으세요 | 2. 삽을 고르세요 | 3. 레밍을 누르세요 |
+| :---: | :---: | :---: |
+| <img src="guide/goal.png" width="215" alt="양옆에 불이 켜진 돌문"> | <img src="guide/digger.png" width="76" alt="오른쪽 위에 D가 적힌 Digger 버튼"> | <img src="guide/assign.png" width="215" alt="기술을 맡긴 레밍 위에 나타난 체크 표시"> |
+| 오른쪽 아래 횃불 두 개가 보이시나요? 저 문이 있는 층까지 길을 내면 됩니다. | 화면 아래쪽에서 삽을 든 [Digger]를 누르세요. 키보드 [D]도 됩니다. | 첫 레밍이 착지해 오른쪽으로 몇 걸음 걸으면 그 레밍을 클릭하세요. 체크 표시가 뜨면 성공입니다. |
+
+| 바닥을 살펴보세요 | 열 명을 모두 구했어요! |
+| :---: | :---: |
+| <img src="guide/tunnel.png" width="320" alt="한 레밍이 바닥을 파기 시작합니다"> | <img src="guide/rescue.png" width="360" alt="구출 결과 화면에 10명 중 10명으로 표시된 모습"> |
+| 한 명이 구멍을 뚫으면 뒤따라오는 친구들도 그 길로 내려갑니다. | [Level complete!]가 뜨면 [Enter]로 다음 스테이지에 가세요. 다시 도전하려면 [R]을 누르세요. |
+
+레밍이 너무 빨리 지나갔나요? [스페이스바]로 잠깐 멈추고 지형을 살펴보세요. 다시 누르면 움직입니다. [↓]로 속도를 늦추셔도 좋습니다.
+
+## 여덟 가지 기술 익히기
+
+![왼쪽부터 등반, 우산, 폭파, 길 막기, 계단 쌓기, 수평 굴착, 대각 굴착, 땅 파기](guide/skills.png)
+
+먼저 기술을 고르고, 일을 맡길 레밍을 누르세요. 레밍 옆 숫자는 그 기술을 더 쓸 수 있는 횟수입니다. 0이라면 다른 방법을 찾아야 해요.
+
+| 키 | 기술 | 이렇게 써 보세요 |
+| --- | --- | --- |
+| [C] | Climber / 등반 | 한 명을 먼저 벽 위로 보내 길을 살펴보세요. |
+| [F] | Floater / 우산 | 높은 곳에서 떨어지기 전에 우산을 주세요. 두 번째 스테이지에서 바로 써 볼 수 있습니다. |
+| [E] | Bomber / 폭파 | 카운트다운 뒤에 지형을 폭파합니다. 폭파를 맡은 레밍은 구할 수 없어요. |
+| [K] | Blocker / 길 막기 | 다른 친구들을 돌려보내고 안전한 길을 만들 시간을 버세요. |
+| [U] | Builder / 계단 쌓기 | 낭떠러지에 도착하기 조금 전에 계단을 만들기 시작하세요. |
+| [B] | Basher / 수평 굴착 | 앞을 막은 벽을 가로로 뚫습니다. |
+| [M] | Miner / 대각 굴착 | 앞으로 나아가며 아래쪽으로 비스듬히 터널을 팝니다. |
+| [D] | Digger / 땅 파기 | 첫 동굴에서처럼 발밑을 수직으로 팝니다. |
+
+키보드가 반응하지 않으면 게임 화면 안을 한 번 클릭하세요. [←]와 [→]로 화면을 옮기고, [↑]와 [↓]로 전체 속도를 50%에서 200%까지 10%씩 바꿀 수 있습니다. 처음부터 다시 하려면 [R]을 누르세요.
+
+## 마음에 드는 스테이지 고르기
+
+![오른쪽 위의 Fun 01, 스피커, 전체 화면, 설정 버튼](guide/menu.png)
+
+오른쪽 위 [Fun 01]을 누르면 아래와 같은 그림이 펼쳐집니다. 난이도를 고른 다음 원하는 번호의 그림을 누르면 그 스테이지가 바로 시작됩니다. 진행 중이던 게임으로 돌아가려면 그림을 고르기 전에 [Esc]를 누르세요.
+
+| [Fun / 기술을 하나씩 익혀요](guide/stages.ko.md#fun) | [Tricky / 같은 동굴, 다른 풀이](guide/stages.ko.md#tricky) |
+| :--- | :--- |
+| [![Fun 스테이지 30개](guide/fun.png)](guide/stages.ko.md#fun) | [![Tricky 스테이지 30개](guide/tricky.png)](guide/stages.ko.md#tricky) |
+| 02번에서는 높은 곳에서 떨어지는 레밍에게 우산을 씌워 보세요. | 15번은 첫 동굴과 똑같이 생겼습니다. 이번엔 폭탄만 쓸 수 있어요. |
+| [Taxing / 계단을 아껴 쓰세요](guide/stages.ko.md#taxing) | [Mayhem / 시간과의 승부](guide/stages.ko.md#mayhem) |
+| [![Taxing 스테이지 30개](guide/taxing.png)](guide/stages.ko.md#taxing) | [![Mayhem 스테이지 30개](guide/mayhem.png)](guide/stages.ko.md#mayhem) |
+| Tricky 03에서 계단 40개로 건넜던 물길이 29번에 다시 나옵니다. 이번에는 계단이 5개뿐입니다. | 03번은 제한 시간이 단 1분입니다. 25명 모두를 구해야 합니다. |
+
+[스테이지 120개 길잡이](guide/stages.ko.md)에는 스테이지마다 지형의 특징, 구출 목표, 제한 시간, 힌트와 곡명을 담았습니다. 더 자세한 공략은 [나무위키의 레밍즈 스테이지 일람](https://namu.wiki/w/%EB%A0%88%EB%B0%8D%EC%A6%88/%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80%20%EC%9D%BC%EB%9E%8C)에서 읽을 수 있습니다.
+
+## 스테이지마다 음악이 달라요
+
+오른쪽 위 톱니바퀴를 누르면 음악과 효과음을 따로 들을 수 있습니다. 소리가 나지 않으면 스피커 버튼을 눌러 소리를 켜고 [음량 설정]도 확인해 보세요.
+
+| [배경음악 듣기](https://jvisualschool.github.io/LemmingsR/music.html) | [효과음 확인](https://jvisualschool.github.io/LemmingsR/sfx-review/) |
+| :--- | :--- |
+| [![곡명과 스테이지 검색창이 있는 음악 재생 화면](guide/music.png)](https://jvisualschool.github.io/LemmingsR/music.html) | [![물에 빠지는 동작과 효과음 재생 화면](guide/sounds.png)](https://jvisualschool.github.io/LemmingsR/sfx-review/) |
+| 스테이지 번호나 곡명으로 120곡을 검색할 수 있습니다. [일시정지]를 누르면 〈동굴의 숨〉도 들을 수 있어요. | 효과음 41종 중 하나를 고르고 재생 버튼을 눌러 보세요. 물보라가 튀는 동작과 풍덩 소리가 함께 나옵니다. |
+
+## 내 컴퓨터에 내려받기
+
+[윈도우와 Mac용 Lemmings R 0.9.1 받기](https://github.com/jvisualschool/LemmingsR/releases/download/v0.9.1/LemmingsR-0.9.1-Portable.zip) (약 670MB)
+
+압축을 풀 공간까지 약 1.5GB를 비워 두세요. 한 파일에 게임과 음원, 효과음, DOS 데이터 28개가 모두 들어 있어서 압축을 풀면 인터넷 없이도 즐길 수 있습니다.
+
+1. 윈도우에서는 받은 ZIP 파일을 마우스 오른쪽 버튼으로 눌러 [모두 압축 풀기]를 선택하세요. Mac에서는 ZIP 파일을 두 번 클릭하세요.
+2. 압축을 푼 LemmingsR 폴더를 여세요. 인텔 또는 AMD 64비트 윈도우에서는 `Play.exe`, Apple Silicon Mac에서는 `Play-Mac`을 엽니다. 실행 파일과 game 폴더는 같은 곳에 두세요.
+3. 작은 실행 창은 열어 두세요. 브라우저가 저절로 열리지 않으면 창에 보이는 `http://127.0.0.1`로 시작하는 주소를 끝까지 복사해 Chrome이나 Edge에 붙여 넣으세요. 노란 [게임 시작]을 누르면 됩니다.
+4. 게임을 마치면 브라우저 탭을 닫고 작은 실행 창에서 [Ctrl + C]를 누르세요.
+
+실행 파일에 디지털 서명이 없어 보안 경고가 뜰 수 있습니다. 이때는 보안 설정을 바꾸지 않고 [웹에서 바로 플레이](https://jvisualschool.github.io/LemmingsR/)할 수 있습니다. 내려받은 폴더에 소스 코드만 보이면 위의 게임 받기 링크를 이용하세요.
 
 <details>
-<summary>Mac이나 Linux를 사용하거나 실행기가 차단된 경우</summary>
+<summary>빈 화면이 뜨거나 파일이 없다고 나오나요? 리눅스에서도 할 수 있나요?</summary>
 
-Apple Silicon Mac에서는 압축을 푼 폴더 안의 `Play-Mac`을 열 수 있습니다. 두 실행기에는 디지털 서명이 없습니다. 출처를 확인한 파일만 사용하세요. 실행이 차단되면 이미 설치된 Python 3을 이용해도 됩니다. `game` 폴더가 보이는 위치에서 터미널을 열고 운영체제에 맞는 명령 한 줄을 실행하세요.
-
-Windows
-
-```powershell
-py -3 -m http.server 8081 --bind 127.0.0.1 --directory game
-```
-
-macOS 또는 Linux
-
-```sh
-python3 -m http.server 8081 --bind 127.0.0.1 --directory game
-```
-
-터미널을 열어 둔 채 [내 PC에서 게임 열기](http://127.0.0.1:8081/)를 누르세요. 8081 포트가 이미 사용 중이면 명령과 주소에서 모두 8082로 바꾸세요. 종료는 [Ctrl + C]입니다.
+ZIP 전체를 새 폴더에 풀고 그 안에서 실행 파일을 여세요. HTML 파일만 열면 화면이 비어 있을 수 있습니다. 리눅스를 쓰거나 이미 Python 3이 설치된 컴퓨터라면 압축을 푼 폴더의 START-HERE.txt에서 다른 실행 방법을 확인하세요.
 
 </details>
 
-## 첫 번째 레밍 구하기
+## 만든 사람들
 
-![Fun 01에서 위층에 있는 레밍 두 마리와 아래층 오른쪽 출구, 주황색으로 선택된 Digger](guide/play.png)
+정진호는 배낭 캐릭터의 모델링, 리깅, 애니메이션, 게임 UI, 배경음악과 사운드를 담당했습니다. 게임의 토대는 Edward Kim과 기여자들이 만든 [Oh My Lemmings](https://github.com/edwardkim/ohmylemmings)의 Rust 엔진과 웹 앱입니다.
 
-1. [Fun 01 / JUST DIG!]에서 시작하세요. 아래 통로 오른쪽에 횃불 두 개가 달린 문이 출구입니다.
-2. 화면 하단의 [Digger]를 누르거나 키보드에서 [D]를 누르세요. 첫 레밍이 아래 통로 위의 흙바닥을 걸을 때 레밍을 클릭하세요. 배정에 성공하면 초록색 체크가 뜹니다.
-3. 바닥에 구멍이 뚫리면 뒤따라오는 레밍들도 아래로 떨어집니다. 5분 안에 10명 중 한 명을 구하면 성공입니다. 다음에는 10명 전원 구출에 도전해 보세요.
+원작 레밍스는 DMA Design이 개발했으며, 원본 설명서에는 © 1991 Psygnosis Ltd.로 표기되어 있습니다. 원작 게임, 상표와 DOS 데이터에는 별도의 권리가 적용됩니다. 프로젝트의 MIT 라이선스는 해당 코드에 적용됩니다. [제작과 권리 안내](CREDITS-AND-RIGHTS.md#한국어) / [DOS 데이터 고지](DOS-DATA-RIGHTS.txt) / [코드 라이선스](LICENSE) / [제3자 고지](THIRD_PARTY_NOTICES.txt)
 
-기술 옆의 숫자는 남은 사용 횟수입니다. 단축키를 쓰기 전에 게임 화면 안쪽을 한 번 클릭하세요. [Space]는 일시정지와 재개, [R]은 다시 시작, [Enter]는 성공 후 다음 단계로 이동입니다. [←]와 [→]로 화면을 옮기고, [↑]와 [↓]로 전체 게임 속도를 50%부터 200%까지 10%씩 바꿀 수 있습니다.
-
-| 키 | 기술 | 사용 방법 |
-| --- | --- | --- |
-| [C] | Climber, 등반 | 먼저 보낼 레밍이 수직 벽을 오르게 합니다. |
-| [F] | Floater, 우산 | 높은 곳에서 떨어지는 레밍에게 우산을 줍니다. |
-| [E] | Bomber, 폭파 | 카운트다운 후 주변을 폭파합니다. 해당 레밍을 잃습니다. |
-| [K] | Blocker, 차단 | 길을 만드는 동안 뒤따르는 레밍을 돌려보냅니다. |
-| [U] | Builder, 계단 쌓기 | 절벽 끝에 닿기 조금 전부터 계단을 쌓습니다. |
-| [B] | Basher, 수평 굴착 | 앞을 가로막는 벽에 수평 통로를 만듭니다. |
-| [M] | Miner, 대각 굴착 | 앞쪽 아래로 비스듬히 굴을 팝니다. |
-| [D] | Digger, 땅 파기 | 발밑을 수직으로 팝니다. |
-
-## 스테이지 고르기
-
-오른쪽 위의 난이도와 번호를 누르세요. 난이도를 선택하면 지형의 특징이 보이는 그림 30장이 나옵니다. [Esc]로 창을 닫으면 하던 게임으로 돌아갑니다. 다른 스테이지를 고르면 새로 시작합니다.
-
-![난이도 탭 네 개와 6열 5행으로 배치한 Fun 스테이지 30개](guide/fun.png)
-
-| 난이도 | 추천 첫 도전 |
-| --- | --- |
-| [Fun 01–30](guide/stages.ko.md#fun) | 첫 일곱 단계에서 기술을 익힌 뒤 동굴과 숲에서 조합해 보세요. |
-| [Tricky 01–30](guide/stages.ko.md#tricky) | Tricky 15를 Fun 01과 비교해 보세요. 같은 동굴에 이번엔 폭탄이 주어집니다. |
-| [Taxing 01–30](guide/stages.ko.md#taxing) | Taxing 29에서 계단 다섯 번만으로 익숙한 물길을 건너 보세요. |
-| [Mayhem 01–30](guide/stages.ko.md#mayhem) | Mayhem 03의 1분 도전과 마지막 산에서 두 무리를 합치는 도전을 해 보세요. |
-
-[전체 스테이지 길잡이](guide/stages.ko.md)에는 각 스테이지의 구출 목표, 제한 시간, 눈여겨볼 점과 곡명을 담았습니다. 더 자세한 공략은 [나무위키의 레밍즈 스테이지 일람](https://namu.wiki/w/%EB%A0%88%EB%B0%8D%EC%A6%88/%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80%20%EC%9D%BC%EB%9E%8C)에서 볼 수 있습니다.
-
-## 배경음악 듣기
-
-오른쪽 위 톱니바퀴에서 [배경음악 듣기]를 선택하세요. 스테이지 번호나 곡명으로 검색하고 난이도별로 골라 들을 수 있습니다. [일시정지] 탭에는 〈동굴의 숨〉이 있습니다. 스테이지 120곡과 일시정지 음악은 압축 파일에 모두 들어 있습니다. 효과음은 [효과음 확인]에서 따로 들어 보세요.
-
-![Fun 01 삽질 스윙을 재생하는 음악 화면과 오른쪽 위 검색창](guide/music.png)
-
-## 문제가 생기면
-
-- 화면이 비어 있으면 압축을 모두 풀었는지 확인하세요. `index.html`을 직접 열었다면 탭을 닫고 실행 창에 표시된 주소를 이용하세요.
-- 소리가 들리지 않으면 오른쪽 위 스피커, 톱니바퀴의 [음량 설정], 브라우저 탭의 음소거 상태를 확인하세요.
-- 실행기에 누락되거나 호환되지 않는 파일명이 나오면 ZIP 전체를 새 폴더에 풀고 다시 실행하세요.
-
-## 원본 소스와 제작 정보
-
-[edwardkim/ohmylemmings](https://github.com/edwardkim/ohmylemmings)의 Rust 게임 코어와 WebAssembly 웹 앱을 사용했습니다. 원본 소스를 만든 Edward Kim과 기여자들께 감사드립니다. [MIT 라이선스](LICENSE)와 [제3자 고지](THIRD_PARTY_NOTICES.txt)를 함께 제공합니다. 원작 레밍스는 DMA Design이 개발했으며, 원본 설명서에는 Psygnosis Ltd.가 1991년 저작권자로 표기돼 있습니다. 동봉한 DOS 파일과 원작 자산은 프로젝트의 MIT 라이선스 적용 범위 밖에 있습니다. 파일 28개의 출처와 권리 범위는 권리 고지에서 확인할 수 있습니다. [원본 설명서 18쪽](https://www.dosdays.co.uk/media/games/lemmings/Lemmings%20-%20Manual.pdf#page=18) | [DOS 데이터 권리 고지](DOS-DATA-RIGHTS.txt)
-
-OPL 라이선스, 소스 압축 파일과 재빌드 안내는 배포 파일 안의 `game/` 폴더에 있습니다. 실행기가 연 주소 뒤에 `audio-license.html`을 붙여 확인할 수 있습니다. 실행기에 사용한 Go 표준 라이브러리의 라이선스는 `GO-LICENSE.txt`에 있습니다.
+[게임 시작하기](https://jvisualschool.github.io/LemmingsR/)　 / 　[English](README.md)　 / 　[배포 파일 목록](https://github.com/jvisualschool/LemmingsR/releases/tag/v0.9.1)

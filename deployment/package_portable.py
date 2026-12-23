@@ -128,7 +128,9 @@ def build(site, output):
         for name in ("README.md", "README.ko.md", "LICENSE", "THIRD_PARTY_NOTICES.txt",
                      "DOS-DATA-RIGHTS.txt", "CREDITS-AND-RIGHTS.md",
                      "guide/stages.md", "guide/stages.ko.md", "guide/play.png", "guide/splash.png",
-                     "guide/music.png", *(f"guide/{rank}.png" for rank in RANKS)):
+                     "guide/music.png", *(f"guide/{rank}.png" for rank in RANKS),
+                     *(f"guide/{image}.png" for image in (
+                         "assign", "digger", "goal", "menu", "rescue", "skills", "sounds", "tunnel"))):
             members[name] = ROOT / name
         packaged = temp / final.name
         with zipfile.ZipFile(packaged, "x") as archive:
