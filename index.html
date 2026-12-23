@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta name="game-stage-maps" content="./stage-maps/">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="game-data" content="./GAME-DATA.json">
+    <meta name="game-hd-stream" content="./HD-WEB.json">
+    <meta name="game-presentation" content="hd">
+    <meta name="game-version" content="0.3.5">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>Lemmings R</title>
+    <link rel="icon" href="./favicon.ico" type="image/x-icon" sizes="16x16 32x32 48x48">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./icon-controls.css">
+</head>
+<body>
+    <main id="game-shell">
+        <dialog id="splash" aria-label="Lemmings R">
+            <button id="splash-start" type="button" disabled>
+                <img src="./splash.webp" width="1254" height="1254" alt="" fetchpriority="high">
+                <span class="splash-action">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" width="22" height="22" fill="currentColor"><path d="M5 4.4a2 2 0 0 1 3-1.7l13 7.6a2 2 0 0 1 0 3.4L8 21.3a2 2 0 0 1-3-1.7z"/></svg>
+                    <span id="splash-label" aria-live="polite">준비 중…</span>
+                </span>
+            </button>
+        </dialog>
+        <script>document.getElementById('splash').showModal();</script>
+        <header>
+            <div class="brand" role="group" aria-label="Lemmings R">
+                <img src="./title-rock.webp" alt="바위 유적" data-title-art>
+                <img src="./title-gear.webp" alt="탐험 장비" data-title-art hidden>
+                <img src="./title-arcade.webp" alt="픽셀 아케이드" data-title-art hidden>
+                <button id="title-style" class="brand-l" type="button" aria-label="타이틀 시안 전환" title="타이틀 시안 전환"></button>
+                <button id="splash-open" type="button" aria-label="시작 화면 보기" title="시작 화면 보기" aria-haspopup="dialog" aria-controls="splash"></button>
+                <button id="presentation" class="brand-r" type="button" aria-label="HD 화면" aria-pressed="false" title="HD로 전환" disabled></button>
+            </div>
+            <div class="game-menu" role="group" aria-label="게임 조작">
+                <span id="stage-title"></span>
+                <div class="level-controls">
+                    <button id="stage-picker" type="button" aria-haspopup="dialog" aria-controls="stage-dialog" title="스테이지 선택" hidden disabled>
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                            <rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+                        </svg>
+                        <span class="visually-hidden">스테이지 선택</span>
+                        <span id="stage-number"></span>
+                    </button>
+                    <label for="scene" class="visually-hidden" hidden>연습 장면</label><select id="scene" disabled hidden><option value="" disabled>연습 장면 선택</option><option value="builder" selected>기술 연습</option><option value="win">구출 장면</option><option value="loss">위험물 장면</option></select>
+                    <div class="level-choice">
+                        <label for="difficulty" class="visually-hidden">난이도</label><select id="difficulty" aria-label="원본 난이도"><option value="fun">Fun</option><option value="tricky">Tricky</option><option value="taxing">Taxing</option><option value="mayhem">Mayhem</option></select>
+                    </div>
+                    <div class="level-choice">
+                        <label for="level" class="visually-hidden">레벨</label><select id="level" aria-label="원본 레벨"></select>
+                    </div>
+                    <label class="icon-control game-image-control file-button" data-icon="folder-open" for="files" data-tooltip="게임 파일 선택" hidden><input id="files" type="file" multiple accept=".dat,.DAT,.exe,.EXE" aria-label="게임 파일 선택" disabled></label>
+                </div>
+                <div class="icon-actions">
+                    <button id="return-to-game" data-icon="arrow-left" class="icon-control game-image-control" type="button" hidden aria-label="게임으로 돌아가기" data-tooltip="게임으로 돌아가기"></button>
+                    <button id="continue" class="icon-control game-image-control" type="button" hidden aria-label="다음 레벨" data-tooltip="다음 레벨" data-icon="step-forward"></button>
+                    <button id="sound" class="icon-control game-image-control" type="button" disabled aria-label="소리 켜기" data-tooltip="소리 켜기" data-icon="volume-x"></button>
+                    <button id="music-retry" class="icon-control game-image-control" type="button" hidden aria-label="음악 재생 재시도" data-tooltip="음악 재생 재시도" data-icon="list-music"></button>
+                    <button id="fullscreen" class="icon-control game-image-control" type="button" disabled aria-label="전체화면" data-tooltip="전체화면" data-icon="maximize"></button>
+                    <a id="settings" data-icon="settings" class="icon-control game-image-control" href="./settings.html?presentation=original&amp;v=2" target="_blank" rel="noopener" aria-haspopup="dialog" aria-controls="settings-dialog" aria-label="설정" data-tooltip="설정" data-icon="settings"></a>
+                </div>
+            </div>
+        </header>
+        <section class="game" aria-label="레밍즈 게임">
+            <div class="screen"><canvas id="game" tabindex="0" width="320" height="200" aria-label="레밍즈 게임 화면" aria-keyshortcuts="F3 F2">Canvas를 지원하는 브라우저에서 실행해주세요.</canvas>
+                <button id="pause-notice" class="pause-notice" type="button" aria-label="게임 계속하기" hidden>
+                    <span class="pause-title">
+                        <img src="./pause-icon.webp" alt="" width="96" height="96">
+                        <span>Paused</span>
+                    </span>
+                    <span class="pause-hint">Click or press Space to resume</span>
+                </button>
+                <aside id="fps-hud" class="fps-hud" aria-label="플레이 성능" hidden><output id="fps-values" aria-live="off"></output><p id="fps-message" role="status"></p><textarea id="fps-report" aria-label="복사할 성능 피드백" readonly hidden></textarea></aside>
+            </div>
+            <section id="download" class="download" aria-label="리소스 준비" hidden>
+                <div class="download-heading"><label for="download-progress">플레이 준비</label><output aria-hidden="true"></output></div>
+                <progress id="download-progress" max="1" aria-describedby="download-hint"></progress>
+                <div class="download-detail"><p id="download-hint" role="status" aria-live="polite"></p><button id="download-retry" class="icon-control" type="button" hidden aria-label="다시 시도" data-tooltip="다시 시도" data-icon="refresh-cw"><svg aria-hidden="true"><use href="./lucide.svg#refresh-cw"></use></svg></button></div>
+            </section>
+            <div class="game-messages">
+                <output id="status" class="visually-hidden" role="status" aria-live="polite">불러오는 중…</output>
+                <output id="audio-status" role="status" aria-live="polite" hidden></output>
+                <p id="music-status" role="status" aria-live="polite" hidden></p>
+                <p id="error" role="alert"></p>
+            </div>
+        </section>
+        <dialog id="stage-dialog" aria-label="스테이지 선택">
+            <div class="stage-heading">
+                <div class="stage-ranks" role="group" aria-label="난이도">
+                    <button type="button" data-rank="fun">Fun</button>
+                    <button type="button" data-rank="tricky">Tricky</button>
+                    <button type="button" data-rank="taxing">Taxing</button>
+                    <button type="button" data-rank="mayhem">Mayhem</button>
+                </div>
+                <form method="dialog">
+                    <button class="icon-control" aria-label="스테이지 선택 닫기"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
+                </form>
+            </div>
+            <div class="stage-grid" role="group"></div>
+        </dialog>
+        <dialog id="settings-dialog" aria-label="설정">
+            <form method="dialog">
+                <button class="icon-control" aria-label="설정 닫기" data-tooltip="설정 닫기"><svg aria-hidden="true"><use href="./lucide.svg#arrow-left"></use></svg></button>
+            </form>
+            <iframe id="settings-frame" title="설정 메뉴"></iframe>
+        </dialog>
+    </main>
+    <script type="module" src="./app.js"></script>
+</body>
+</html>

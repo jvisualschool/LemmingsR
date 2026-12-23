@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>설정 | Lemmings R</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./icon-controls.css">
+    <link rel="stylesheet" href="./settings.css?v=2">
+</head>
+<body>
+    <main class="settings-page">
+        <div class="settings-heading">
+            <h1>설정</h1>
+            <a id="return-to-game" class="icon-control" href="./" hidden aria-label="게임으로 돌아가기" data-tooltip="게임으로 돌아가기"><svg aria-hidden="true"><use href="./lucide.svg#arrow-left"></use></svg></a>
+        </div>
+        <nav class="settings-menu" aria-label="설정 메뉴">
+            <a href="./volume.html">
+                <svg aria-hidden="true"><use href="./lucide.svg#volume-2"></use></svg>
+                <span>음량 설정</span>
+                <svg aria-hidden="true"><use href="./lucide.svg#chevron-right"></use></svg>
+            </a>
+            <a href="./sfx-review/">
+                <svg aria-hidden="true"><use href="./lucide.svg#headphones"></use></svg>
+                <span>효과음 확인</span>
+                <svg aria-hidden="true"><use href="./lucide.svg#chevron-right"></use></svg>
+            </a>
+            <a href="./music.html">
+                <svg aria-hidden="true"><use href="./lucide.svg#list-music"></use></svg>
+                <span>배경음악 듣기</span>
+                <svg aria-hidden="true"><use href="./lucide.svg#chevron-right"></use></svg>
+            </a>
+            <a href="./audio-license.html?v=3">
+                <svg aria-hidden="true"><use href="./lucide.svg#info"></use></svg>
+                <span>오디오 라이선스</span>
+                <svg aria-hidden="true"><use href="./lucide.svg#chevron-right"></use></svg>
+            </a>
+        </nav>
+    </main>
+    <script type="module" src="./settings.js?v=2"></script>
+</body>
+</html>

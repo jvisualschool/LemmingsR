@@ -1,0 +1,10 @@
+{
+  "archive": "audio-source.zip",
+  "archive_bytes": 111136458,
+  "archive_sha256": "948b951926f28866ec28f70aaa13c7ad20780539e4c53ae20c9bd379b9e7e279",
+  "license": "LGPL-2.1-or-later",
+  "license_sha256": "20c17d8b8c48a600800dfd14f95d5cb9ff47066a9641ddeab48dc54aec96e331",
+  "notice": "audio-license.html",
+  "source_files": 1000,
+  "wasm_sha256": "b2487ec6d60d4077d8c1698a4fe984ce1632ef9c5eaf139d448de8dc5f34a647"
+}

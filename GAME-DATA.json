@@ -1,0 +1,245 @@
+{
+  "profile": "dos-original-vga",
+  "original_game_data": true,
+  "levels": 120,
+  "files": [
+    {
+      "name": "ADLIB.DAT",
+      "size": 12988,
+      "sha256": "43eceee3e88fde48c679c635ee208d2af9ade1ed789dc291d647e7d314ffdcfe",
+      "source": "dos-pack",
+      "path": "adlib.dat",
+      "role": "engine-resource"
+    },
+    {
+      "name": "GROUND0O.DAT",
+      "size": 1056,
+      "sha256": "86ecce12dea563b97d07339028780a0a50fc2cc75a67f682bf4d9aff8cf4b24a",
+      "source": "lemmix-orig",
+      "path": "GROUND0O.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "GROUND1O.DAT",
+      "size": 1056,
+      "sha256": "baf7a2ea30b07d2dc7968a5fb590987b3775840c57e6268437d3dce969b64d65",
+      "source": "lemmix-orig",
+      "path": "GROUND1O.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "GROUND2O.DAT",
+      "size": 1056,
+      "sha256": "52e62aeefd6cd548690c02af6474936c5e16112e115ca7808c3748e500a9412d",
+      "source": "lemmix-orig",
+      "path": "GROUND2O.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "GROUND3O.DAT",
+      "size": 1056,
+      "sha256": "f4df8579a30cb55dae4a06f606e0453cb0931219efadf3e9465d681a43a2722c",
+      "source": "lemmix-orig",
+      "path": "GROUND3O.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "GROUND4O.DAT",
+      "size": 1056,
+      "sha256": "9669ee978e5adf5f8d5bfeb80ccc5d6c20e75e32f55e2a5c1c738f64af8faa91",
+      "source": "lemmix-orig",
+      "path": "GROUND4O.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL000.DAT",
+      "size": 3722,
+      "sha256": "2b9d4502ae1837faa3a6ff7a8b11eb75cbb6a555aa0e5c9f266f0e33a4cf444f",
+      "source": "lemmix-orig",
+      "path": "LEVEL000.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL001.DAT",
+      "size": 4519,
+      "sha256": "52c60bf66d31514ba7f05970901cbde98e10e4020b8cc5d99c5bdf0eca43a2a9",
+      "source": "lemmix-orig",
+      "path": "LEVEL001.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL002.DAT",
+      "size": 4819,
+      "sha256": "3216e70e91b5a1f8fc34d92e90167762df018f56dbd253b02e655e2beb1e0854",
+      "source": "lemmix-orig",
+      "path": "LEVEL002.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL003.DAT",
+      "size": 6827,
+      "sha256": "6a4984e3ef13e8450c65dffe67baf9b7dee22f2f97af42072c60c8965d7ba94c",
+      "source": "lemmix-orig",
+      "path": "LEVEL003.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL004.DAT",
+      "size": 3889,
+      "sha256": "c4c103ef26a275918586eed9e9fc63ba1f91125fe7bd70c0c1f97614367f50df",
+      "source": "lemmix-orig",
+      "path": "LEVEL004.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL005.DAT",
+      "size": 7255,
+      "sha256": "ba7ae3d24331e1a0d87b46d1332b4cf74a09c9e584ad12ea672ee555da1a52cc",
+      "source": "lemmix-orig",
+      "path": "LEVEL005.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL006.DAT",
+      "size": 7149,
+      "sha256": "34052d7c5ea66748c5a81fe69060bbf081d3be3232dce05945b51bf2cb4f0472",
+      "source": "lemmix-orig",
+      "path": "LEVEL006.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL007.DAT",
+      "size": 5253,
+      "sha256": "f827359ac4a66e5e945d74f322982e8419d7c55f2e47044674fe10fd423a9cde",
+      "source": "lemmix-orig",
+      "path": "LEVEL007.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL008.DAT",
+      "size": 7037,
+      "sha256": "b014f73c65aa57c7a014c896ac4f7dd58291946526db5ebb059ebbd3ea80d174",
+      "source": "lemmix-orig",
+      "path": "LEVEL008.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "LEVEL009.DAT",
+      "size": 4932,
+      "sha256": "0cb73f259510c25c29f21103ac1d04c0643756b6ea81b91b47d0c46259fe1a83",
+      "source": "lemmix-orig",
+      "path": "LEVEL009.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "MAIN.DAT",
+      "size": 56472,
+      "sha256": "2aec688c334e60322998811a8b6f9d5c13f8090b46ca6c2a6cb1c8db3b733545",
+      "source": "lemmix-orig",
+      "path": "MAIN.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "ODDTABLE.DAT",
+      "size": 4480,
+      "sha256": "e6d425592fe2cda43ec1169995cd8deeb0bdb74eb464728f4c05eb1ddefae8d0",
+      "source": "lemmix-orig",
+      "path": "ODDTABLE.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "VGAGR0.DAT",
+      "size": 24464,
+      "sha256": "9bd5ae2e0aed013bd369a469ac14afeb1beb22524fc820920d6e38766ea48680",
+      "source": "lemmix-orig",
+      "path": "VGAGR0.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "VGAGR1.DAT",
+      "size": 32966,
+      "sha256": "bf49fc528b68d00c5738b6e7cd9244812bc74b0fc03ea9f862009a11009149e5",
+      "source": "lemmix-orig",
+      "path": "VGAGR1.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "VGAGR2.DAT",
+      "size": 22290,
+      "sha256": "f8305e71295c5909ee7692e4391aae65443298faef4d96e5fe17b24afa0eadcc",
+      "source": "lemmix-orig",
+      "path": "VGAGR2.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "VGAGR3.DAT",
+      "size": 22775,
+      "sha256": "19d3e2ba0db60bf855d8ce83459f53d83a2048763124932f533eb1c42f7809d9",
+      "source": "lemmix-orig",
+      "path": "VGAGR3.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "VGAGR4.DAT",
+      "size": 28692,
+      "sha256": "40a99d3d9540609da9d6a74c07a832786818aed361326e37c01a909a1615921d",
+      "source": "lemmix-orig",
+      "path": "VGAGR4.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "VGALEMMI.EXE",
+      "size": 83194,
+      "sha256": "4f21e94d53b7ea814ade802b4a37d42481da3876e31fb5a23090e19c9600f21c",
+      "source": "dos-pack",
+      "path": "vgalemmi.exe",
+      "role": "reference-runtime"
+    },
+    {
+      "name": "VGASPEC0.DAT",
+      "size": 28655,
+      "sha256": "a647110ca059fd18917e8a289668167a3a77975ca1096d7f7fdd9557fee95ce0",
+      "source": "lemmix-orig",
+      "path": "VGASPEC0.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "VGASPEC1.DAT",
+      "size": 18567,
+      "sha256": "b0a8ce1a8888feda8720c7df1222911ae9241f3acbfd42adda243bd5ba5a2306",
+      "source": "lemmix-orig",
+      "path": "VGASPEC1.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "VGASPEC2.DAT",
+      "size": 23284,
+      "sha256": "602fde697bb49df8d86fd800643cc3439a4f136223af0bf1ee46e2bff5e0e3cd",
+      "source": "lemmix-orig",
+      "path": "VGASPEC2.DAT",
+      "role": "engine-resource"
+    },
+    {
+      "name": "VGASPEC3.DAT",
+      "size": 34827,
+      "sha256": "918f21db3a16741f1a58b06bcef2b4ff63dc16f0e8746d0393dc023ea57cb2d4",
+      "source": "lemmix-orig",
+      "path": "VGASPEC3.DAT",
+      "role": "engine-resource"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lemmix-orig",
+      "kind": "zip",
+      "url": "https://raw.githubusercontent.com/ericlangedijk/Lemmix/40e9bc34451f0e9127fd53b290a3877e700d143d/src/Data/Styles/Orig/orig.zip",
+      "size": 336839,
+      "sha256": "bf1f2dbd11cd20df9f748047f8c4a32e7033d3ac7bb4b77058c3ecf27c0a9d6d"
+    },
+    {
+      "id": "dos-pack",
+      "kind": "directory",
+      "base_url": "https://raw.githubusercontent.com/VorticonCmdr/lemmings/1f9258d198e85da4815d90c9cd0b55b70b4f5098/gamedata/lemmings/"
+    }
+  ]
+}

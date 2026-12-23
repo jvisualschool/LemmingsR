@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <title>음량 설정 | Lemmings R</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./icon-controls.css">
+    <link rel="stylesheet" href="./settings.css">
+</head>
+<body>
+    <main class="settings-page">
+        <h1>음량 설정</h1>
+        <section class="settings-panel" aria-label="음량 조절">
+            <label for="master">전체 음량 <output id="master-value" for="master"></output></label>
+            <input id="master" type="range" min="0" max="100" step="1">
+            <label for="music">음악 <output id="music-value" for="music"></output></label>
+            <input id="music" type="range" min="0" max="100" step="1">
+            <label for="effects">효과음 <output id="effects-value" for="effects"></output></label>
+            <input id="effects" type="range" min="0" max="100" step="1">
+            <p id="settings-error" role="status" hidden></p>
+        </section>
+        <nav class="settings-dock" aria-label="설정으로 돌아가기">
+            <a class="icon-control" href="./settings.html" aria-label="설정으로 돌아가기" data-tooltip="설정으로 돌아가기"><svg aria-hidden="true"><use href="./lucide.svg#arrow-left"></use></svg></a>
+        </nav>
+    </main>
+    <script type="module" src="./settings.js"></script>
+</body>
+</html>
