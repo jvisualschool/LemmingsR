@@ -8,9 +8,11 @@
 
 배낭을 멘 레밍 열 명이 동굴 안으로 떨어집니다. 이 친구들은 발밑에 길이 없어도 계속 걸어요. 누가 어디서 무슨 일을 할지 정해 주는 게 여러분의 역할입니다. 한 명에게만 일을 맡겨 열 명 모두를 구해 볼까요?
 
-<a href="https://jvisualschool.github.io/LemmingsR/"><img src="guide/splash.png" alt="레밍스 시작 화면. 아래쪽에 노란 게임 시작 버튼이 있습니다." width="740"></a>
+| [게임 시작 화면](https://jvisualschool.github.io/LemmingsR/) | [▶ 제작 영상 보기 (YouTube, 0:45)](https://youtu.be/q34q13VCpTE) |
+| :---: | :---: |
+| <a href="https://jvisualschool.github.io/LemmingsR/"><img src="guide/splash.png" alt="레밍스 시작 화면. 아래쪽에 노란 게임 시작 버튼이 있습니다." width="380"></a> | <a href="https://youtu.be/q34q13VCpTE"><img src="https://i.ytimg.com/vi/q34q13VCpTE/maxresdefault.jpg" width="380" alt="Making of Lemmings R 2026 유튜브 영상 재생"></a> |
 
-위 그림을 누르면 게임이 열립니다. 화면 아래 노란 [게임 시작] 버튼이 나타나면 눌러 주세요. 따로 설치할 필요가 없습니다.
+왼쪽 게임 그림을 누르면 게임이 열립니다. 화면 아래 노란 [게임 시작] 버튼이 나타나면 눌러 주세요. 따로 설치할 필요가 없습니다.
 
 ## 첫 구출 따라 하기
 

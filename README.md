@@ -8,9 +8,11 @@ English　|　[한국어로 읽기](README.ko.md)　|　Version 0.9.1
 
 Ten little walkers are about to drop into a cave. They walk on their own, even when the floor runs out. You choose who gets a job and when. Can you get all ten to the door with a single click?
 
-<a href="https://jvisualschool.github.io/LemmingsR/"><img src="guide/splash.png" alt="Play Lemmings R. The yellow Start button is at the bottom of the picture." width="740"></a>
+| [Game start screen](https://jvisualschool.github.io/LemmingsR/) | [▶ Watch the making of (YouTube, 0:45)](https://youtu.be/q34q13VCpTE) |
+| :---: | :---: |
+| <a href="https://jvisualschool.github.io/LemmingsR/"><img src="guide/splash.png" alt="Play Lemmings R. The yellow Start button is at the bottom of the picture." width="380"></a> | <a href="https://youtu.be/q34q13VCpTE"><img src="https://i.ytimg.com/vi/q34q13VCpTE/maxresdefault.jpg" width="380" alt="Making of Lemmings R 2026 – watch on YouTube"></a> |
 
-Click the picture, wait for the yellow [게임 시작] (Start) button, then press it. You can play without installing anything. The menus are in Korean. The pictures below show exactly what to look for.
+Click the game picture on the left, wait for the yellow [게임 시작] (Start) button, then press it. You can play without installing anything. The menus are in Korean. The pictures below show exactly what to look for.
 
 ## Your first rescue
 
